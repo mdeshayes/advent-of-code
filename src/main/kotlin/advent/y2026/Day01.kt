@@ -10,36 +10,28 @@ fun main() {
 }
 
 class Day01(lines: List<String>) {
-    fun getResult(): Long {
-        val idsAndCount = ids.map { it to ids.count { id -> it == id } }.toMutableList()
-        val first = idsAndCount.maxBy { it.second }
-        println("First $first")
-        idsAndCount.removeAll { it == first }
-        val second = idsAndCount.maxBy { it.second }
-        idsAndCount.removeAll { it == second }
-        println("Second $second")
-        val third = idsAndCount.maxBy { it.second }
-        println("Third $third")
-        return (first.first * second.first * third.first).toLong()
-    }
-
-    fun getResult2(): Long {
-        val idsAndCount = ids.map { it to ids.count { id -> it == id } }.toMutableList()
-        val first = idsAndCount.minBy { it.second }
-        println("First $first")
-        idsAndCount.removeAll { it == first }
-        val second = idsAndCount.minBy { it.second }
-        idsAndCount.removeAll { it == second }
-        println("Second $second")
-        val third = idsAndCount.minBy { it.second }
-        println("Third $third")
-        return (first.first * second.first * third.first).toLong()
-    }
 
     private val ids = lines.map {
-        it.toInt()
+        it.toLong()
     }
 
+    fun getResult(): Long = ids
+        .map { it to count(it) }
+        .toSet()
+        .sortedByDescending { it.second }
+        .take(3)
+        .map { it.first }
+        .reduce { acc, id -> acc * id }
+
+    fun getResult2(): Long = ids
+        .map { it to count(it) }
+        .toSet()
+        .sortedBy { it.second }
+        .take(3)
+        .map { it.first }
+        .reduce { acc, id -> acc * id }
+
+    private fun count(lng: Long): Int = ids.count { id -> id == lng }
 
 }
 
