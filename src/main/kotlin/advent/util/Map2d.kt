@@ -28,7 +28,7 @@ class Map2d<T : Any>(lines: List<String>, mapFunc: (Char) -> T) : Iterable<Pair<
         return getOrNull(coord.first, coord.second)
     }
 
-    fun get(coord: Pair<Int, Int>) = getOrNull(coord)!!
+    operator fun get(coord: Pair<Int, Int>) = getOrNull(coord)!!
 
     fun getOrNull(x: Int, y: Int): T? {
         return try {
