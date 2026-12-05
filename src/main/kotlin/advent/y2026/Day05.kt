@@ -6,14 +6,13 @@ import kotlin.math.floor
 fun main() {
     val allLines = readAllLines("2026/day5_example.txt")
     val day05 = Day05(allLines)
-//    println("Part1: ${day05.getSumOfEveryReachableNumbers()}")
+    println("Part1: ${day05.getSumOfEveryReachableNumbers()}")
     println("Part2: ${day05.getSumOfEveryReachableNumbersNoLimit()}")
 }
 
 class Day05(lines: List<String>) {
 
-
-    private val cache = mutableMapOf<Pair<String, Int>, Set<String>>()
+    private var cache = mutableMapOf<Pair<String, Int>, Set<String>>()
 
     fun getSumOfEveryReachableNumbers(): Int {
         val everyReachableNumbers = getEveryReachableNumbers("0", mutableSetOf(), 0, 3)
@@ -21,6 +20,7 @@ class Day05(lines: List<String>) {
     }
 
     fun getSumOfEveryReachableNumbersNoLimit(): Long {
+        cache = mutableMapOf()
         val everyReachableNumbers = getEveryReachableNumbers("0", mutableSetOf(), 0, 12)
         return everyReachableNumbers.sumOf { it.toLong() }
     }
@@ -29,8 +29,9 @@ class Day05(lines: List<String>) {
         initialValue: String,
         foundNumbers: Set<String>,
         buttonPressed: Int,
-        buttonLimit: Int? = null,
+        buttonLimit: Int,
     ): Set<String> {
+        if (foundNumbers.contains(initialValue)) return mutableSetOf()
         val fromCache = getFromCache(initialValue, buttonPressed)
         if (fromCache != null) {
             return fromCache
@@ -146,4 +147,3 @@ class Day05(lines: List<String>) {
 
 
 }
-
