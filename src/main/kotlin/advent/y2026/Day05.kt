@@ -4,13 +4,12 @@ import advent.util.readAllLines
 import kotlin.math.floor
 
 fun main() {
-    val allLines = readAllLines("2026/day5_example.txt")
-    val day05 = Day05(allLines)
+    val day05 = Day05()
     println("Part1: ${day05.getSumOfEveryReachableNumbers()}")
     println("Part2: ${day05.getSumOfEveryReachableNumbersNoLimit()}")
 }
 
-class Day05(lines: List<String>) {
+class Day05() {
 
     private var cache = mutableMapOf<Pair<String, Int>, Set<String>>()
 
