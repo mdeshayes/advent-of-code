@@ -1,0 +1,1270 @@
+RelativeToInstruction(name=MFPM, otherPoint=DPKR, deltaX=-323, deltaY=99) depth=0
+OutsideInstruction(name=MFPM, firstPoint=SC, secondPoint=FHSPD) depth=0
+OutsideInstruction(name=MFPM, firstPoint=JJDVJ, secondPoint=RVF) depth=0
+BetweenInstruction(name=MFPM, firstPoint=RGH, secondPoint=PNHQ) depth=0
+BetweenInstruction(name=MFPM, firstPoint=RGH, secondPoint=PNHQ) depth=0
+RelativeToInstruction(name=MFPM, otherPoint=DPKR, deltaX=-323, deltaY=99) depth=0
+RelativeToInstruction(name=DPKR, otherPoint=MFPM, deltaX=323, deltaY=-99) depth=1
+BetweenInstruction(name=FHSPD, firstPoint=CS, secondPoint=RWPR) depth=1
+RelativeToInstruction(name=SC, otherPoint=QH, deltaX=46, deltaY=-52) depth=1
+BetweenInstruction(name=DPKR, firstPoint=QM, secondPoint=CP) depth=1
+BetweenInstruction(name=SC, firstPoint=FHSPD, secondPoint=MFPM) depth=1
+OutsideInstruction(name=FHSPD, firstPoint=SC, secondPoint=MFPM) depth=1
+BetweenInstruction(name=JJDVJ, firstPoint=RVF, secondPoint=MFPM) depth=1
+OutsideInstruction(name=RVF, firstPoint=JJDVJ, secondPoint=MFPM) depth=1
+OutsideInstruction(name=PNHQ, firstPoint=MFPM, secondPoint=RGH) depth=1
+OutsideInstruction(name=RGH, firstPoint=MFPM, secondPoint=PNHQ) depth=1
+OutsideInstruction(name=PNHQ, firstPoint=MFPM, secondPoint=RGH) depth=1
+OutsideInstruction(name=RGH, firstPoint=MFPM, secondPoint=PNHQ) depth=1
+OutsideInstruction(name=JJDVJ, firstPoint=JPQ, secondPoint=MQ) depth=1
+RelativeToInstruction(name=DPKR, otherPoint=MFPM, deltaX=323, deltaY=-99) depth=1
+OutsideInstruction(name=JJDVJ, firstPoint=JPQ, secondPoint=BJVV) depth=1
+BetweenInstruction(name=MQ, firstPoint=FDCNWT, secondPoint=VCD) depth=2
+RelativeToInstruction(name=CP, otherPoint=DS, deltaX=7, deltaY=-80) depth=2
+OutsideInstruction(name=RWPR, firstPoint=FHSPD, secondPoint=CS) depth=2
+OutsideInstruction(name=CS, firstPoint=FHSPD, secondPoint=RWPR) depth=2
+RelativeToInstruction(name=RWPR, otherPoint=TR, deltaX=262, deltaY=-36) depth=2
+RelativeToInstruction(name=QH, otherPoint=SC, deltaX=-46, deltaY=52) depth=2
+BetweenInstruction(name=QH, firstPoint=JRTWNF, secondPoint=MQPNGP) depth=2
+OutsideInstruction(name=CP, firstPoint=DPKR, secondPoint=QM) depth=2
+OutsideInstruction(name=QM, firstPoint=DPKR, secondPoint=CP) depth=2
+OutsideInstruction(name=MQ, firstPoint=NGNSJS, secondPoint=CVVKMP) depth=2
+RelativeToInstruction(name=CP, otherPoint=DS, deltaX=7, deltaY=-80) depth=2
+OutsideInstruction(name=BJVV, firstPoint=GB, secondPoint=FPP) depth=2
+RelativeToInstruction(name=CS, otherPoint=GNCGK, deltaX=262, deltaY=-36) depth=2
+BetweenInstruction(name=JPQ, firstPoint=MQ, secondPoint=JJDVJ) depth=2
+OutsideInstruction(name=MQ, firstPoint=JPQ, secondPoint=JJDVJ) depth=2
+BetweenInstruction(name=JPQ, firstPoint=BJVV, secondPoint=JJDVJ) depth=2
+OutsideInstruction(name=BJVV, firstPoint=JPQ, secondPoint=JJDVJ) depth=2
+RelativeToInstruction(name=JRTWNF, otherPoint=KJPSN, deltaX=-118, deltaY=159) depth=3
+OutsideInstruction(name=VCD, firstPoint=MQ, secondPoint=FDCNWT) depth=3
+OutsideInstruction(name=FDCNWT, firstPoint=MQ, secondPoint=VCD) depth=3
+RelativeToInstruction(name=NGNSJS, otherPoint=PVHPCS, deltaX=-66, deltaY=91) depth=3
+RelativeToInstruction(name=DS, otherPoint=CP, deltaX=-7, deltaY=80) depth=3
+RelativeToInstruction(name=TR, otherPoint=RWPR, deltaX=-262, deltaY=36) depth=3
+OutsideInstruction(name=MQPNGP, firstPoint=QH, secondPoint=JRTWNF) depth=3
+OutsideInstruction(name=JRTWNF, firstPoint=QH, secondPoint=MQPNGP) depth=3
+OutsideInstruction(name=GB, firstPoint=VNFWPH, secondPoint=JDWM) depth=3
+RelativeToInstruction(name=GB, otherPoint=TMQWKW, deltaX=46, deltaY=83) depth=3
+RelativeToInstruction(name=JRTWNF, otherPoint=KJPSN, deltaX=-118, deltaY=159) depth=3
+OutsideInstruction(name=JRTWNF, firstPoint=MF, secondPoint=CDWH) depth=3
+OutsideInstruction(name=NGNSJS, firstPoint=MC, secondPoint=NDSFC) depth=3
+BetweenInstruction(name=NGNSJS, firstPoint=CVVKMP, secondPoint=MQ) depth=3
+OutsideInstruction(name=CVVKMP, firstPoint=NGNSJS, secondPoint=MQ) depth=3
+RelativeToInstruction(name=DS, otherPoint=STDT, deltaX=59, deltaY=-83) depth=3
+RelativeToInstruction(name=DS, otherPoint=DRTG, deltaX=88, deltaY=336) depth=3
+OutsideInstruction(name=GNCGK, firstPoint=BRQ, secondPoint=TR) depth=3
+OutsideInstruction(name=TR, firstPoint=BRQ, secondPoint=GNCGK) depth=3
+OutsideInstruction(name=JRTWNF, firstPoint=RMKJW, secondPoint=WDFSDV) depth=3
+OutsideInstruction(name=DS, firstPoint=BNDGSC, secondPoint=GRS) depth=3
+RelativeToInstruction(name=DS, otherPoint=CP, deltaX=-7, deltaY=80) depth=3
+OutsideInstruction(name=FDCNWT, firstPoint=TMB, secondPoint=VCD) depth=3
+OutsideInstruction(name=VCD, firstPoint=TMB, secondPoint=FDCNWT) depth=3
+RelativeToInstruction(name=DS, otherPoint=STDT, deltaX=59, deltaY=-83) depth=3
+BetweenInstruction(name=MQPNGP, firstPoint=JSGFS, secondPoint=TTH) depth=3
+BetweenInstruction(name=DS, firstPoint=MKNGMB, secondPoint=BM) depth=3
+BetweenInstruction(name=GB, firstPoint=FPP, secondPoint=BJVV) depth=3
+OutsideInstruction(name=FPP, firstPoint=GB, secondPoint=BJVV) depth=3
+RelativeToInstruction(name=GNCGK, otherPoint=CS, deltaX=-262, deltaY=36) depth=3
+RelativeToInstruction(name=KJPSN, otherPoint=JRTWNF, deltaX=118, deltaY=-159) depth=4
+RelativeToInstruction(name=BRQ, otherPoint=JMHT, deltaX=-14, deltaY=-42) depth=4
+RelativeToInstruction(name=PVHPCS, otherPoint=NGNSJS, deltaX=66, deltaY=-91) depth=4
+BetweenInstruction(name=VNFWPH, firstPoint=JDWM, secondPoint=GB) depth=4
+OutsideInstruction(name=JDWM, firstPoint=VNFWPH, secondPoint=GB) depth=4
+RelativeToInstruction(name=TMQWKW, otherPoint=GB, deltaX=-46, deltaY=-83) depth=4
+OutsideInstruction(name=MC, firstPoint=NF, secondPoint=FHCJKC) depth=4
+RelativeToInstruction(name=KJPSN, otherPoint=JRTWNF, deltaX=118, deltaY=-159) depth=4
+BetweenInstruction(name=MF, firstPoint=JRTWNF, secondPoint=CDWH) depth=4
+OutsideInstruction(name=CDWH, firstPoint=MF, secondPoint=JRTWNF) depth=4
+BetweenInstruction(name=MC, firstPoint=NDSFC, secondPoint=NGNSJS) depth=4
+OutsideInstruction(name=NDSFC, firstPoint=MC, secondPoint=NGNSJS) depth=4
+OutsideInstruction(name=PVHPCS, firstPoint=RKNJR, secondPoint=DFP) depth=4
+RelativeToInstruction(name=STDT, otherPoint=DS, deltaX=-59, deltaY=83) depth=4
+RelativeToInstruction(name=DRTG, otherPoint=WH, deltaX=98, deltaY=-258) depth=4
+OutsideInstruction(name=TMQWKW, firstPoint=HMMQCF, secondPoint=HKMM) depth=4
+RelativeToInstruction(name=BRQ, otherPoint=MFRS, deltaX=-216, deltaY=-250) depth=4
+RelativeToInstruction(name=DRTG, otherPoint=DS, deltaX=-88, deltaY=-336) depth=4
+BetweenInstruction(name=BRQ, firstPoint=TR, secondPoint=GNCGK) depth=4
+RelativeToInstruction(name=WDFSDV, otherPoint=RDCD, deltaX=180, deltaY=-16) depth=4
+BetweenInstruction(name=RMKJW, firstPoint=JRTWNF, secondPoint=WDFSDV) depth=4
+OutsideInstruction(name=WDFSDV, firstPoint=RMKJW, secondPoint=JRTWNF) depth=4
+BetweenInstruction(name=BNDGSC, firstPoint=GRS, secondPoint=DS) depth=4
+OutsideInstruction(name=GRS, firstPoint=BNDGSC, secondPoint=DS) depth=4
+BetweenInstruction(name=TMB, firstPoint=GBSR, secondPoint=RKH) depth=4
+RelativeToInstruction(name=MKNGMB, otherPoint=NQPDW, deltaX=-26, deltaY=137) depth=4
+RelativeToInstruction(name=TTH, otherPoint=TG, deltaX=-89, deltaY=-56) depth=4
+BetweenInstruction(name=MF, firstPoint=BM, secondPoint=MKNGMB) depth=4
+OutsideInstruction(name=MKNGMB, firstPoint=MF, secondPoint=BM) depth=4
+OutsideInstruction(name=BM, firstPoint=MF, secondPoint=MKNGMB) depth=4
+BetweenInstruction(name=TMB, firstPoint=VCD, secondPoint=FDCNWT) depth=4
+RelativeToInstruction(name=STDT, otherPoint=DS, deltaX=-59, deltaY=83) depth=4
+BetweenInstruction(name=CDWH, firstPoint=JHBCF, secondPoint=HRW) depth=4
+OutsideInstruction(name=TTH, firstPoint=MQPNGP, secondPoint=JSGFS) depth=4
+OutsideInstruction(name=JSGFS, firstPoint=MQPNGP, secondPoint=TTH) depth=4
+RelativeToInstruction(name=NDSFC, otherPoint=DFP, deltaX=-66, deltaY=91) depth=4
+RelativeToInstruction(name=BRQ, otherPoint=JMHT, deltaX=-14, deltaY=-42) depth=4
+OutsideInstruction(name=BM, firstPoint=DS, secondPoint=MKNGMB) depth=4
+OutsideInstruction(name=MKNGMB, firstPoint=DS, secondPoint=BM) depth=4
+RelativeToInstruction(name=BNDGSC, otherPoint=TTVTK, deltaX=-142, deltaY=192) depth=4
+RelativeToInstruction(name=CDWH, otherPoint=KD, deltaX=-14, deltaY=354) depth=4
+RelativeToInstruction(name=JDWM, otherPoint=HKMM, deltaX=46, deltaY=83) depth=4
+BetweenInstruction(name=CDWH, firstPoint=KNRW, secondPoint=PDDDV) depth=4
+OutsideInstruction(name=WDFSDV, firstPoint=TW, secondPoint=GF) depth=4
+OutsideInstruction(name=BNDGSC, firstPoint=SJMHPK, secondPoint=SHNQ) depth=4
+RelativeToInstruction(name=JSGFS, otherPoint=FCMW, deltaX=-89, deltaY=-56) depth=4
+RelativeToInstruction(name=CDWH, otherPoint=KD, deltaX=-14, deltaY=354) depth=4
+OutsideInstruction(name=SJMHPK, firstPoint=BNM, secondPoint=JSSMG) depth=5
+RelativeToInstruction(name=JMHT, otherPoint=BRQ, deltaX=14, deltaY=42) depth=5
+OutsideInstruction(name=TTVTK, firstPoint=RTBMQQ, secondPoint=TBMMB) depth=5
+RelativeToInstruction(name=HRW, otherPoint=MGMW, deltaX=299, deltaY=3) depth=5
+RelativeToInstruction(name=WH, otherPoint=HV, deltaX=362, deltaY=-198) depth=5
+RelativeToInstruction(name=GBSR, otherPoint=WJDDJB, deltaX=-109, deltaY=211) depth=5
+BetweenInstruction(name=NF, firstPoint=FHCJKC, secondPoint=MC) depth=5
+OutsideInstruction(name=FHCJKC, firstPoint=NF, secondPoint=MC) depth=5
+OutsideInstruction(name=GBSR, firstPoint=WMTTB, secondPoint=WT) depth=5
+BetweenInstruction(name=RKNJR, firstPoint=DFP, secondPoint=PVHPCS) depth=5
+OutsideInstruction(name=DFP, firstPoint=RKNJR, secondPoint=PVHPCS) depth=5
+RelativeToInstruction(name=SHNQ, otherPoint=TBMMB, deltaX=-142, deltaY=192) depth=5
+RelativeToInstruction(name=WH, otherPoint=DRTG, deltaX=-98, deltaY=258) depth=5
+BetweenInstruction(name=HMMQCF, firstPoint=TMQWKW, secondPoint=HKMM) depth=5
+OutsideInstruction(name=HKMM, firstPoint=HMMQCF, secondPoint=TMQWKW) depth=5
+RelativeToInstruction(name=MFRS, otherPoint=BRQ, deltaX=216, deltaY=250) depth=5
+RelativeToInstruction(name=RDCD, otherPoint=WDFSDV, deltaX=-180, deltaY=16) depth=5
+BetweenInstruction(name=TW, firstPoint=TQPVQ, secondPoint=WHMCBF) depth=5
+OutsideInstruction(name=TG, firstPoint=QMHB, secondPoint=FCMW) depth=5
+OutsideInstruction(name=FCMW, firstPoint=QMHB, secondPoint=TG) depth=5
+OutsideInstruction(name=HRW, firstPoint=NTWFSC, secondPoint=NN) depth=5
+BetweenInstruction(name=MFRS, firstPoint=FMQDK, secondPoint=HRKPW) depth=5
+RelativeToInstruction(name=PDDDV, otherPoint=RGMMTQ, deltaX=81, deltaY=86) depth=5
+OutsideInstruction(name=HMMQCF, firstPoint=PMWQ, secondPoint=BGRSWP) depth=5
+OutsideInstruction(name=RKH, firstPoint=TMB, secondPoint=GBSR) depth=5
+OutsideInstruction(name=GBSR, firstPoint=TMB, secondPoint=RKH) depth=5
+RelativeToInstruction(name=NQPDW, otherPoint=MKNGMB, deltaX=26, deltaY=-137) depth=5
+RelativeToInstruction(name=RKH, otherPoint=FWN, deltaX=79, deltaY=2) depth=5
+RelativeToInstruction(name=TG, otherPoint=TTH, deltaX=89, deltaY=56) depth=5
+OutsideInstruction(name=HRW, firstPoint=CDWH, secondPoint=JHBCF) depth=5
+OutsideInstruction(name=JHBCF, firstPoint=CDWH, secondPoint=HRW) depth=5
+RelativeToInstruction(name=DFP, otherPoint=NDSFC, deltaX=66, deltaY=-91) depth=5
+OutsideInstruction(name=RKNJR, firstPoint=RBTNK, secondPoint=QNTW) depth=5
+RelativeToInstruction(name=JMHT, otherPoint=BRQ, deltaX=14, deltaY=42) depth=5
+RelativeToInstruction(name=GF, otherPoint=QCRHW, deltaX=180, deltaY=-16) depth=5
+RelativeToInstruction(name=TTVTK, otherPoint=BNDGSC, deltaX=142, deltaY=-192) depth=5
+RelativeToInstruction(name=KD, otherPoint=CDWH, deltaX=14, deltaY=-354) depth=5
+OutsideInstruction(name=GBSR, firstPoint=WMTTB, secondPoint=WT) depth=5
+RelativeToInstruction(name=HKMM, otherPoint=JDWM, deltaX=-46, deltaY=-83) depth=5
+OutsideInstruction(name=PDDDV, firstPoint=CDWH, secondPoint=KNRW) depth=5
+OutsideInstruction(name=KNRW, firstPoint=CDWH, secondPoint=PDDDV) depth=5
+OutsideInstruction(name=RDCD, firstPoint=SVTQ, secondPoint=QCRHW) depth=5
+BetweenInstruction(name=TW, firstPoint=WDFSDV, secondPoint=GF) depth=5
+OutsideInstruction(name=GF, firstPoint=TW, secondPoint=WDFSDV) depth=5
+BetweenInstruction(name=SJMHPK, firstPoint=SHNQ, secondPoint=BNDGSC) depth=5
+OutsideInstruction(name=SHNQ, firstPoint=SJMHPK, secondPoint=BNDGSC) depth=5
+RelativeToInstruction(name=FCMW, otherPoint=JSGFS, deltaX=89, deltaY=56) depth=5
+RelativeToInstruction(name=GBSR, otherPoint=TTD, deltaX=54, deltaY=185) depth=5
+RelativeToInstruction(name=KD, otherPoint=CDWH, deltaX=14, deltaY=-354) depth=5
+RelativeToInstruction(name=KNRW, otherPoint=KGG, deltaX=81, deltaY=86) depth=5
+BetweenInstruction(name=FHCJKC, firstPoint=FDV, secondPoint=FQBB) depth=5
+RelativeToInstruction(name=SVTQ, otherPoint=THHKB, deltaX=-136, deltaY=180) depth=6
+RelativeToInstruction(name=QMHB, otherPoint=KN, deltaX=4, deltaY=198) depth=6
+BetweenInstruction(name=BNM, firstPoint=SJMHPK, secondPoint=JSSMG) depth=6
+OutsideInstruction(name=JSSMG, firstPoint=BNM, secondPoint=SJMHPK) depth=6
+OutsideInstruction(name=JSSMG, firstPoint=TP, secondPoint=CR) depth=6
+RelativeToInstruction(name=KGG, otherPoint=RQSVPR, deltaX=-92, deltaY=137) depth=6
+BetweenInstruction(name=RTBMQQ, firstPoint=TTVTK, secondPoint=TBMMB) depth=6
+OutsideInstruction(name=TBMMB, firstPoint=RTBMQQ, secondPoint=TTVTK) depth=6
+RelativeToInstruction(name=MGMW, otherPoint=HRW, deltaX=-299, deltaY=-3) depth=6
+RelativeToInstruction(name=NN, otherPoint=FBSDMW, deltaX=299, deltaY=3) depth=6
+RelativeToInstruction(name=HV, otherPoint=WH, deltaX=-362, deltaY=198) depth=6
+RelativeToInstruction(name=WJDDJB, otherPoint=GBSR, deltaX=109, deltaY=-211) depth=6
+BetweenInstruction(name=WMTTB, firstPoint=WT, secondPoint=GBSR) depth=6
+OutsideInstruction(name=WT, firstPoint=WMTTB, secondPoint=GBSR) depth=6
+RelativeToInstruction(name=TBMMB, otherPoint=SHNQ, deltaX=142, deltaY=-192) depth=6
+BetweenInstruction(name=RBTNK, firstPoint=KRSH, secondPoint=FDCVR) depth=6
+RelativeToInstruction(name=HRKPW, otherPoint=QKHTBC, deltaX=194, deltaY=101) depth=6
+OutsideInstruction(name=NTWFSC, firstPoint=DGMBQ, secondPoint=KRRD) depth=6
+RelativeToInstruction(name=JSSMG, otherPoint=MDQPF, deltaX=101, deltaY=-87) depth=6
+OutsideInstruction(name=PMWQ, firstPoint=NQWSHM, secondPoint=MFJ) depth=6
+BetweenInstruction(name=SVTQ, firstPoint=TFP, secondPoint=GRHFKC) depth=6
+OutsideInstruction(name=MGMW, firstPoint=HPPKQC, secondPoint=FBSDMW) depth=6
+OutsideInstruction(name=WHMCBF, firstPoint=TW, secondPoint=TQPVQ) depth=6
+OutsideInstruction(name=TQPVQ, firstPoint=TW, secondPoint=WHMCBF) depth=6
+BetweenInstruction(name=QMHB, firstPoint=FCMW, secondPoint=TG) depth=6
+BetweenInstruction(name=NTWFSC, firstPoint=NN, secondPoint=HRW) depth=6
+OutsideInstruction(name=NN, firstPoint=NTWFSC, secondPoint=HRW) depth=6
+RelativeToInstruction(name=TQPVQ, otherPoint=QGJGH, deltaX=2, deltaY=-58) depth=6
+OutsideInstruction(name=HRKPW, firstPoint=MFRS, secondPoint=FMQDK) depth=6
+OutsideInstruction(name=FMQDK, firstPoint=MFRS, secondPoint=HRKPW) depth=6
+BetweenInstruction(name=WHMCBF, firstPoint=KFDHJ, secondPoint=VKF) depth=6
+RelativeToInstruction(name=RGMMTQ, otherPoint=PDDDV, deltaX=-81, deltaY=-86) depth=6
+RelativeToInstruction(name=FMQDK, otherPoint=KV, deltaX=194, deltaY=101) depth=6
+BetweenInstruction(name=PMWQ, firstPoint=BGRSWP, secondPoint=HMMQCF) depth=6
+OutsideInstruction(name=BGRSWP, firstPoint=PMWQ, secondPoint=HMMQCF) depth=6
+RelativeToInstruction(name=RTBMQQ, otherPoint=PQ, deltaX=242, deltaY=158) depth=6
+RelativeToInstruction(name=FWN, otherPoint=RKH, deltaX=-79, deltaY=-2) depth=6
+RelativeToInstruction(name=RTBMQQ, otherPoint=PQ, deltaX=242, deltaY=158) depth=6
+RelativeToInstruction(name=FQBB, otherPoint=PRGJKB, deltaX=174, deltaY=246) depth=6
+RelativeToInstruction(name=TTD, otherPoint=SD, deltaX=-230, deltaY=12) depth=6
+BetweenInstruction(name=RBTNK, firstPoint=RKNJR, secondPoint=QNTW) depth=6
+OutsideInstruction(name=QNTW, firstPoint=RBTNK, secondPoint=RKNJR) depth=6
+OutsideInstruction(name=KGG, firstPoint=FDQB, secondPoint=RGMMTQ) depth=6
+OutsideInstruction(name=RGMMTQ, firstPoint=FDQB, secondPoint=KGG) depth=6
+OutsideInstruction(name=FWN, firstPoint=PDJ, secondPoint=WJM) depth=6
+OutsideInstruction(name=QMHB, firstPoint=MVB, secondPoint=BJ) depth=6
+RelativeToInstruction(name=QCRHW, otherPoint=GF, deltaX=-180, deltaY=16) depth=6
+OutsideInstruction(name=NTWFSC, firstPoint=WHWD, secondPoint=JWJHC) depth=6
+RelativeToInstruction(name=QMHB, otherPoint=KN, deltaX=4, deltaY=198) depth=6
+BetweenInstruction(name=WMTTB, firstPoint=GBSR, secondPoint=WT) depth=6
+OutsideInstruction(name=WT, firstPoint=WMTTB, secondPoint=GBSR) depth=6
+BetweenInstruction(name=SVTQ, firstPoint=QCRHW, secondPoint=RDCD) depth=6
+OutsideInstruction(name=QCRHW, firstPoint=SVTQ, secondPoint=RDCD) depth=6
+RelativeToInstruction(name=TTD, otherPoint=GBSR, deltaX=-54, deltaY=-185) depth=6
+RelativeToInstruction(name=RTBMQQ, otherPoint=VFSG, deltaX=-53, deltaY=246) depth=6
+OutsideInstruction(name=HV, firstPoint=JD, secondPoint=GMK) depth=6
+BetweenInstruction(name=JSSMG, firstPoint=TTB, secondPoint=FSV) depth=6
+RelativeToInstruction(name=KGG, otherPoint=KNRW, deltaX=-81, deltaY=-86) depth=6
+OutsideInstruction(name=NTWFSC, firstPoint=WHWD, secondPoint=JWJHC) depth=6
+BetweenInstruction(name=FWN, firstPoint=PK, secondPoint=MRK) depth=6
+BetweenInstruction(name=FWN, firstPoint=PK, secondPoint=MRK) depth=6
+RelativeToInstruction(name=FDV, otherPoint=HJN, deltaX=174, deltaY=246) depth=6
+OutsideInstruction(name=FQBB, firstPoint=FHCJKC, secondPoint=FDV) depth=6
+OutsideInstruction(name=FDV, firstPoint=FHCJKC, secondPoint=FQBB) depth=6
+RelativeToInstruction(name=JSSMG, otherPoint=MDQPF, deltaX=101, deltaY=-87) depth=6
+RelativeToInstruction(name=THHKB, otherPoint=SVTQ, deltaX=136, deltaY=-180) depth=7
+RelativeToInstruction(name=KN, otherPoint=QMHB, deltaX=-4, deltaY=-198) depth=7
+BetweenInstruction(name=TFP, firstPoint=VMQD, secondPoint=QPDK) depth=7
+RelativeToInstruction(name=CR, otherPoint=SRPP, deltaX=-4, deltaY=-13) depth=7
+BetweenInstruction(name=JD, firstPoint=MVJV, secondPoint=Q) depth=7
+RelativeToInstruction(name=KRRD, otherPoint=TM, deltaX=163, deltaY=-119) depth=7
+BetweenInstruction(name=VFSG, firstPoint=VNVH, secondPoint=BK) depth=7
+BetweenInstruction(name=TP, firstPoint=JSSMG, secondPoint=CR) depth=7
+OutsideInstruction(name=CR, firstPoint=TP, secondPoint=JSSMG) depth=7
+RelativeToInstruction(name=RQSVPR, otherPoint=KGG, deltaX=92, deltaY=-137) depth=7
+RelativeToInstruction(name=FSV, otherPoint=TDRRB, deltaX=5, deltaY=-191) depth=7
+RelativeToInstruction(name=VFSG, otherPoint=CRNK, deltaX=311, deltaY=-232) depth=7
+RelativeToInstruction(name=FBSDMW, otherPoint=NN, deltaX=-299, deltaY=-3) depth=7
+OutsideInstruction(name=FDQB, firstPoint=SSH, secondPoint=TVCM) depth=7
+BetweenInstruction(name=DGMBQ, firstPoint=PWKCWJ, secondPoint=VRHHRT) depth=7
+OutsideInstruction(name=CR, firstPoint=QCW, secondPoint=QQ) depth=7
+BetweenInstruction(name=GMK, firstPoint=PPWCGN, secondPoint=DFFQGT) depth=7
+OutsideInstruction(name=FDCVR, firstPoint=RBTNK, secondPoint=KRSH) depth=7
+OutsideInstruction(name=KRSH, firstPoint=RBTNK, secondPoint=FDCVR) depth=7
+RelativeToInstruction(name=QKHTBC, otherPoint=HRKPW, deltaX=-194, deltaY=-101) depth=7
+BetweenInstruction(name=DGMBQ, firstPoint=NTWFSC, secondPoint=KRRD) depth=7
+OutsideInstruction(name=KRRD, firstPoint=DGMBQ, secondPoint=NTWFSC) depth=7
+RelativeToInstruction(name=MDQPF, otherPoint=JSSMG, deltaX=-101, deltaY=87) depth=7
+BetweenInstruction(name=NQWSHM, firstPoint=PMWQ, secondPoint=MFJ) depth=7
+OutsideInstruction(name=MFJ, firstPoint=NQWSHM, secondPoint=PMWQ) depth=7
+BetweenInstruction(name=CR, firstPoint=JCGS, secondPoint=WVJPTQ) depth=7
+OutsideInstruction(name=GRHFKC, firstPoint=SVTQ, secondPoint=TFP) depth=7
+OutsideInstruction(name=TFP, firstPoint=SVTQ, secondPoint=GRHFKC) depth=7
+RelativeToInstruction(name=NQWSHM, otherPoint=JCGS, deltaX=-274, deltaY=90) depth=7
+BetweenInstruction(name=HPPKQC, firstPoint=FBSDMW, secondPoint=MGMW) depth=7
+OutsideInstruction(name=FBSDMW, firstPoint=HPPKQC, secondPoint=MGMW) depth=7
+RelativeToInstruction(name=QGJGH, otherPoint=TQPVQ, deltaX=-2, deltaY=58) depth=7
+OutsideInstruction(name=VKF, firstPoint=WHMCBF, secondPoint=KFDHJ) depth=7
+OutsideInstruction(name=KFDHJ, firstPoint=WHMCBF, secondPoint=VKF) depth=7
+RelativeToInstruction(name=KV, otherPoint=FMQDK, deltaX=-194, deltaY=-101) depth=7
+BetweenInstruction(name=WJM, firstPoint=SGBM, secondPoint=HNRC) depth=7
+OutsideInstruction(name=KFDHJ, firstPoint=RCQQ, secondPoint=VKF) depth=7
+OutsideInstruction(name=VKF, firstPoint=RCQQ, secondPoint=KFDHJ) depth=7
+RelativeToInstruction(name=CR, otherPoint=WQ, deltaX=188, deltaY=-147) depth=7
+RelativeToInstruction(name=PQ, otherPoint=RTBMQQ, deltaX=-242, deltaY=-158) depth=7
+RelativeToInstruction(name=QGJGH, otherPoint=NNK, deltaX=305, deltaY=-71) depth=7
+BetweenInstruction(name=HPPKQC, firstPoint=PWJJ, secondPoint=RRMVN) depth=7
+RelativeToInstruction(name=PQ, otherPoint=RTBMQQ, deltaX=-242, deltaY=-158) depth=7
+RelativeToInstruction(name=KRRD, otherPoint=TM, deltaX=163, deltaY=-119) depth=7
+RelativeToInstruction(name=PRGJKB, otherPoint=FQBB, deltaX=-174, deltaY=-246) depth=7
+RelativeToInstruction(name=SD, otherPoint=TTD, deltaX=230, deltaY=-12) depth=7
+RelativeToInstruction(name=TTB, otherPoint=CPG, deltaX=5, deltaY=-191) depth=7
+OutsideInstruction(name=QKHTBC, firstPoint=PKNQM, secondPoint=KV) depth=7
+OutsideInstruction(name=KV, firstPoint=PKNQM, secondPoint=QKHTBC) depth=7
+BetweenInstruction(name=FDQB, firstPoint=RGMMTQ, secondPoint=KGG) depth=7
+BetweenInstruction(name=PDJ, firstPoint=WJM, secondPoint=FWN) depth=7
+OutsideInstruction(name=WJM, firstPoint=PDJ, secondPoint=FWN) depth=7
+RelativeToInstruction(name=VFSG, otherPoint=KQ, deltaX=-110, deltaY=-124) depth=7
+BetweenInstruction(name=MVB, firstPoint=BJ, secondPoint=QMHB) depth=7
+OutsideInstruction(name=BJ, firstPoint=MVB, secondPoint=QMHB) depth=7
+BetweenInstruction(name=WHWD, firstPoint=JWJHC, secondPoint=NTWFSC) depth=7
+OutsideInstruction(name=JWJHC, firstPoint=WHWD, secondPoint=NTWFSC) depth=7
+OutsideInstruction(name=KRRD, firstPoint=HDH, secondPoint=JGPSRJ) depth=7
+RelativeToInstruction(name=KN, otherPoint=QMHB, deltaX=-4, deltaY=-198) depth=7
+BetweenInstruction(name=BJ, firstPoint=VHBPMW, secondPoint=PKS) depth=7
+RelativeToInstruction(name=VFSG, otherPoint=KQ, deltaX=-110, deltaY=-124) depth=7
+RelativeToInstruction(name=CR, otherPoint=WQ, deltaX=188, deltaY=-147) depth=7
+BetweenInstruction(name=QGJGH, firstPoint=HH, secondPoint=PMFRSW) depth=7
+OutsideInstruction(name=TFP, firstPoint=SHV, secondPoint=GRHFKC) depth=7
+OutsideInstruction(name=GRHFKC, firstPoint=SHV, secondPoint=TFP) depth=7
+RelativeToInstruction(name=FDCVR, otherPoint=PP, deltaX=130, deltaY=-189) depth=7
+RelativeToInstruction(name=VFSG, otherPoint=RTBMQQ, deltaX=53, deltaY=-246) depth=7
+OutsideInstruction(name=SD, firstPoint=QCW, secondPoint=WB) depth=7
+OutsideInstruction(name=PRGJKB, firstPoint=HPFCR, secondPoint=HJN) depth=7
+OutsideInstruction(name=HJN, firstPoint=HPFCR, secondPoint=PRGJKB) depth=7
+BetweenInstruction(name=JD, firstPoint=GMK, secondPoint=HV) depth=7
+OutsideInstruction(name=GMK, firstPoint=JD, secondPoint=HV) depth=7
+RelativeToInstruction(name=CR, otherPoint=SRPP, deltaX=-4, deltaY=-13) depth=7
+OutsideInstruction(name=FSV, firstPoint=JSSMG, secondPoint=TTB) depth=7
+OutsideInstruction(name=TTB, firstPoint=JSSMG, secondPoint=FSV) depth=7
+BetweenInstruction(name=WJM, firstPoint=JC, secondPoint=TQBGCN) depth=7
+BetweenInstruction(name=WHWD, firstPoint=JWJHC, secondPoint=NTWFSC) depth=7
+OutsideInstruction(name=JWJHC, firstPoint=WHWD, secondPoint=NTWFSC) depth=7
+OutsideInstruction(name=MRK, firstPoint=FWN, secondPoint=PK) depth=7
+OutsideInstruction(name=PK, firstPoint=FWN, secondPoint=MRK) depth=7
+BetweenInstruction(name=MVB, firstPoint=TQGGS, secondPoint=DF) depth=7
+OutsideInstruction(name=MRK, firstPoint=FWN, secondPoint=PK) depth=7
+OutsideInstruction(name=PK, firstPoint=FWN, secondPoint=MRK) depth=7
+RelativeToInstruction(name=HJN, otherPoint=FDV, deltaX=-174, deltaY=-246) depth=7
+RelativeToInstruction(name=MDQPF, otherPoint=JSSMG, deltaX=-101, deltaY=87) depth=7
+RelativeToInstruction(name=JCGS, otherPoint=BGF, deltaX=-75, deltaY=-258) depth=8
+OutsideInstruction(name=QPDK, firstPoint=TFP, secondPoint=VMQD) depth=8
+OutsideInstruction(name=VMQD, firstPoint=TFP, secondPoint=QPDK) depth=8
+BetweenInstruction(name=HH, firstPoint=HWKTRG, secondPoint=VSSDG) depth=8
+RelativeToInstruction(name=SRPP, otherPoint=CR, deltaX=4, deltaY=13) depth=8
+OutsideInstruction(name=Q, firstPoint=JD, secondPoint=MVJV) depth=8
+OutsideInstruction(name=MVJV, firstPoint=JD, secondPoint=Q) depth=8
+RelativeToInstruction(name=TM, otherPoint=KRRD, deltaX=-163, deltaY=119) depth=8
+RelativeToInstruction(name=JC, otherPoint=NRKKH, deltaX=-62, deltaY=106) depth=8
+OutsideInstruction(name=BK, firstPoint=VFSG, secondPoint=VNVH) depth=8
+OutsideInstruction(name=VNVH, firstPoint=VFSG, secondPoint=BK) depth=8
+OutsideInstruction(name=QQ, firstPoint=FM, secondPoint=JSSS) depth=8
+RelativeToInstruction(name=TDRRB, otherPoint=FSV, deltaX=-5, deltaY=191) depth=8
+OutsideInstruction(name=VMQD, firstPoint=WMC, secondPoint=DJSC) depth=8
+OutsideInstruction(name=JGPSRJ, firstPoint=FHMFPP, secondPoint=HBRH) depth=8
+RelativeToInstruction(name=CRNK, otherPoint=VFSG, deltaX=-311, deltaY=232) depth=8
+BetweenInstruction(name=SSH, firstPoint=FDQB, secondPoint=TVCM) depth=8
+OutsideInstruction(name=TVCM, firstPoint=SSH, secondPoint=FDQB) depth=8
+RelativeToInstruction(name=QCW, otherPoint=JKMMG, deltaX=165, deltaY=286) depth=8
+OutsideInstruction(name=VRHHRT, firstPoint=DGMBQ, secondPoint=PWKCWJ) depth=8
+OutsideInstruction(name=PWKCWJ, firstPoint=DGMBQ, secondPoint=VRHHRT) depth=8
+BetweenInstruction(name=QCW, firstPoint=QQ, secondPoint=CR) depth=8
+OutsideInstruction(name=QQ, firstPoint=QCW, secondPoint=CR) depth=8
+OutsideInstruction(name=DFFQGT, firstPoint=GMK, secondPoint=PPWCGN) depth=8
+OutsideInstruction(name=PPWCGN, firstPoint=GMK, secondPoint=DFFQGT) depth=8
+OutsideInstruction(name=BK, firstPoint=PSKN, secondPoint=GKRJ) depth=8
+BetweenInstruction(name=QQ, firstPoint=FMFJJP, secondPoint=BSSQ) depth=8
+BetweenInstruction(name=Q, firstPoint=HNRC, secondPoint=HPJ) depth=8
+OutsideInstruction(name=HNRC, firstPoint=Q, secondPoint=HPJ) depth=8
+RelativeToInstruction(name=CRNK, otherPoint=RNDJPP, deltaX=196, deltaY=4) depth=8
+BetweenInstruction(name=BK, firstPoint=GFKTQH, secondPoint=DWH) depth=8
+OutsideInstruction(name=WVJPTQ, firstPoint=CR, secondPoint=JCGS) depth=8
+OutsideInstruction(name=JCGS, firstPoint=CR, secondPoint=WVJPTQ) depth=8
+RelativeToInstruction(name=JCGS, otherPoint=NQWSHM, deltaX=274, deltaY=-90) depth=8
+RelativeToInstruction(name=PKS, otherPoint=WCSH, deltaX=-204, deltaY=26) depth=8
+OutsideInstruction(name=HNRC, firstPoint=CBPSK, secondPoint=HPJ) depth=8
+BetweenInstruction(name=DF, firstPoint=FWBR, secondPoint=PKRDM) depth=8
+OutsideInstruction(name=PWJJ, firstPoint=TFVH, secondPoint=RRMVN) depth=8
+OutsideInstruction(name=RRMVN, firstPoint=TFVH, secondPoint=PWJJ) depth=8
+RelativeToInstruction(name=SSH, otherPoint=CM, deltaX=-30, deltaY=-106) depth=8
+OutsideInstruction(name=HNRC, firstPoint=WJM, secondPoint=SGBM) depth=8
+OutsideInstruction(name=SGBM, firstPoint=WJM, secondPoint=HNRC) depth=8
+BetweenInstruction(name=RCQQ, firstPoint=VKF, secondPoint=KFDHJ) depth=8
+RelativeToInstruction(name=DFFQGT, otherPoint=JGQWHV, deltaX=-112, deltaY=-232) depth=8
+RelativeToInstruction(name=WQ, otherPoint=CR, deltaX=-188, deltaY=147) depth=8
+BetweenInstruction(name=QQ, firstPoint=FMFJJP, secondPoint=BSSQ) depth=8
+RelativeToInstruction(name=NNK, otherPoint=QGJGH, deltaX=-305, deltaY=71) depth=8
+OutsideInstruction(name=RRMVN, firstPoint=HPPKQC, secondPoint=PWJJ) depth=8
+OutsideInstruction(name=PWJJ, firstPoint=HPPKQC, secondPoint=RRMVN) depth=8
+RelativeToInstruction(name=TM, otherPoint=KRRD, deltaX=-163, deltaY=119) depth=8
+OutsideInstruction(name=RCQQ, firstPoint=JWHDJT, secondPoint=QJTWT) depth=8
+RelativeToInstruction(name=CPG, otherPoint=TTB, deltaX=-5, deltaY=191) depth=8
+BetweenInstruction(name=PKNQM, firstPoint=KV, secondPoint=QKHTBC) depth=8
+OutsideInstruction(name=CPG, firstPoint=SPS, secondPoint=TDRRB) depth=8
+OutsideInstruction(name=TDRRB, firstPoint=SPS, secondPoint=CPG) depth=8
+BetweenInstruction(name=PMFRSW, firstPoint=VBNS, secondPoint=MSWC) depth=8
+RelativeToInstruction(name=KQ, otherPoint=VFSG, deltaX=110, deltaY=124) depth=8
+BetweenInstruction(name=SHV, firstPoint=BWSV, secondPoint=DWKGM) depth=8
+RelativeToInstruction(name=SSH, otherPoint=SJJSN, deltaX=218, deltaY=-95) depth=8
+BetweenInstruction(name=HDH, firstPoint=JGPSRJ, secondPoint=KRRD) depth=8
+OutsideInstruction(name=JGPSRJ, firstPoint=HDH, secondPoint=KRRD) depth=8
+BetweenInstruction(name=JC, firstPoint=QSMCBC, secondPoint=WWP) depth=8
+RelativeToInstruction(name=TQBGCN, otherPoint=JJC, deltaX=-62, deltaY=106) depth=8
+OutsideInstruction(name=PKS, firstPoint=BJ, secondPoint=VHBPMW) depth=8
+OutsideInstruction(name=VHBPMW, firstPoint=BJ, secondPoint=PKS) depth=8
+RelativeToInstruction(name=QCW, otherPoint=MRTBSR, deltaX=192, deltaY=-84) depth=8
+RelativeToInstruction(name=TQGGS, otherPoint=PJR, deltaX=-41, deltaY=190) depth=8
+RelativeToInstruction(name=QCW, otherPoint=MRTBSR, deltaX=192, deltaY=-84) depth=8
+RelativeToInstruction(name=KQ, otherPoint=VFSG, deltaX=110, deltaY=124) depth=8
+RelativeToInstruction(name=SSH, otherPoint=SJJSN, deltaX=218, deltaY=-95) depth=8
+RelativeToInstruction(name=WQ, otherPoint=CR, deltaX=-188, deltaY=147) depth=8
+RelativeToInstruction(name=PPWCGN, otherPoint=VNT, deltaX=-112, deltaY=-232) depth=8
+OutsideInstruction(name=TVCM, firstPoint=DJF, secondPoint=DDC) depth=8
+OutsideInstruction(name=VRHHRT, firstPoint=PCG, secondPoint=PWKCWJ) depth=8
+OutsideInstruction(name=PWKCWJ, firstPoint=PCG, secondPoint=VRHHRT) depth=8
+OutsideInstruction(name=PMFRSW, firstPoint=QGJGH, secondPoint=HH) depth=8
+OutsideInstruction(name=HH, firstPoint=QGJGH, secondPoint=PMFRSW) depth=8
+OutsideInstruction(name=PP, firstPoint=QJGGW, secondPoint=SKGCM) depth=8
+BetweenInstruction(name=PKNQM, firstPoint=PCBH, secondPoint=FRRV) depth=8
+BetweenInstruction(name=WB, firstPoint=NPRB, secondPoint=CPK) depth=8
+BetweenInstruction(name=SHV, firstPoint=GRHFKC, secondPoint=TFP) depth=8
+RelativeToInstruction(name=PP, otherPoint=FDCVR, deltaX=-130, deltaY=189) depth=8
+BetweenInstruction(name=QCW, firstPoint=WB, secondPoint=SD) depth=8
+OutsideInstruction(name=WB, firstPoint=QCW, secondPoint=SD) depth=8
+BetweenInstruction(name=HPFCR, firstPoint=HJN, secondPoint=PRGJKB) depth=8
+BetweenInstruction(name=MVJV, firstPoint=HKQCW, secondPoint=BNFMB) depth=8
+RelativeToInstruction(name=SRPP, otherPoint=CR, deltaX=4, deltaY=13) depth=8
+OutsideInstruction(name=RCQQ, firstPoint=JWHDJT, secondPoint=QJTWT) depth=8
+OutsideInstruction(name=TQBGCN, firstPoint=WJM, secondPoint=JC) depth=8
+OutsideInstruction(name=JC, firstPoint=WJM, secondPoint=TQBGCN) depth=8
+OutsideInstruction(name=DF, firstPoint=MVB, secondPoint=TQGGS) depth=8
+OutsideInstruction(name=TQGGS, firstPoint=MVB, secondPoint=DF) depth=8
+RelativeToInstruction(name=TM, otherPoint=STND, deltaX=-262, deltaY=-19) depth=8
+BetweenInstruction(name=HDH, firstPoint=JGPSRJ, secondPoint=GSQC) depth=8
+OutsideInstruction(name=JGPSRJ, firstPoint=HDH, secondPoint=GSQC) depth=8
+RelativeToInstruction(name=VHBPMW, otherPoint=GDT, deltaX=-204, deltaY=26) depth=8
+BetweenInstruction(name=BK, firstPoint=HPD, secondPoint=MNWDFW) depth=8
+OutsideInstruction(name=VMQD, firstPoint=WMC, secondPoint=DJSC) depth=8
+BetweenInstruction(name=BK, firstPoint=HPD, secondPoint=MNWDFW) depth=8
+OutsideInstruction(name=QQ, firstPoint=FM, secondPoint=JSSS) depth=8
+RelativeToInstruction(name=BGF, otherPoint=JCGS, deltaX=75, deltaY=258) depth=9
+BetweenInstruction(name=SKGCM, firstPoint=RMCFR, secondPoint=PM) depth=9
+OutsideInstruction(name=VSSDG, firstPoint=HH, secondPoint=HWKTRG) depth=9
+OutsideInstruction(name=HWKTRG, firstPoint=HH, secondPoint=VSSDG) depth=9
+BetweenInstruction(name=PKRDM, firstPoint=RHS, secondPoint=MCNRF) depth=9
+RelativeToInstruction(name=NRKKH, otherPoint=JC, deltaX=62, deltaY=-106) depth=9
+OutsideInstruction(name=HKQCW, firstPoint=WNB, secondPoint=BNFMB) depth=9
+OutsideInstruction(name=BNFMB, firstPoint=WNB, secondPoint=HKQCW) depth=9
+RelativeToInstruction(name=RNDJPP, otherPoint=SKJ, deltaX=174, deltaY=-204) depth=9
+BetweenInstruction(name=FM, firstPoint=JSSS, secondPoint=QQ) depth=9
+OutsideInstruction(name=JSSS, firstPoint=FM, secondPoint=QQ) depth=9
+OutsideInstruction(name=WG, firstPoint=NQMCBS, secondPoint=GFMRK) depth=9
+RelativeToInstruction(name=DJF, otherPoint=WQCRV, deltaX=-39, deltaY=-29) depth=9
+BetweenInstruction(name=WMC, firstPoint=VMQD, secondPoint=DJSC) depth=9
+OutsideInstruction(name=DJSC, firstPoint=WMC, secondPoint=VMQD) depth=9
+OutsideInstruction(name=PSKN, firstPoint=SKHQ, secondPoint=FVPD) depth=9
+BetweenInstruction(name=FHMFPP, firstPoint=JGPSRJ, secondPoint=HBRH) depth=9
+OutsideInstruction(name=HBRH, firstPoint=FHMFPP, secondPoint=JGPSRJ) depth=9
+OutsideInstruction(name=FWBR, firstPoint=SNNF, secondPoint=BMV) depth=9
+OutsideInstruction(name=PCG, firstPoint=KHBC, secondPoint=GDV) depth=9
+RelativeToInstruction(name=CM, otherPoint=RQVDNC, deltaX=38, deltaY=-28) depth=9
+RelativeToInstruction(name=MSWC, otherPoint=GP, deltaX=-203, deltaY=-140) depth=9
+RelativeToInstruction(name=VBNS, otherPoint=BDDK, deltaX=-203, deltaY=-140) depth=9
+RelativeToInstruction(name=JKMMG, otherPoint=QCW, deltaX=-165, deltaY=-286) depth=9
+OutsideInstruction(name=PSKN, firstPoint=SKHQ, secondPoint=FVPD) depth=9
+OutsideInstruction(name=PCG, firstPoint=VG, secondPoint=SMSWWQ) depth=9
+OutsideInstruction(name=BWSV, firstPoint=MFVBG, secondPoint=MTFF) depth=9
+OutsideInstruction(name=FHMFPP, firstPoint=JRTG, secondPoint=CDWQK) depth=9
+BetweenInstruction(name=PSKN, firstPoint=GKRJ, secondPoint=BK) depth=9
+OutsideInstruction(name=GKRJ, firstPoint=PSKN, secondPoint=BK) depth=9
+RelativeToInstruction(name=DDC, otherPoint=RB, deltaX=-213, deltaY=-54) depth=9
+OutsideInstruction(name=BSSQ, firstPoint=QQ, secondPoint=FMFJJP) depth=9
+OutsideInstruction(name=FMFJJP, firstPoint=QQ, secondPoint=BSSQ) depth=9
+OutsideInstruction(name=HPJ, firstPoint=Q, secondPoint=HNRC) depth=9
+RelativeToInstruction(name=RNDJPP, otherPoint=CRNK, deltaX=-196, deltaY=-4) depth=9
+OutsideInstruction(name=DWH, firstPoint=BK, secondPoint=GFKTQH) depth=9
+OutsideInstruction(name=GFKTQH, firstPoint=BK, secondPoint=DWH) depth=9
+OutsideInstruction(name=QSMCBC, firstPoint=SVP, secondPoint=HKD) depth=9
+OutsideInstruction(name=FWBR, firstPoint=SMPNHH, secondPoint=CPVMCJ) depth=9
+OutsideInstruction(name=FHMFPP, firstPoint=JQJ, secondPoint=CDWQK) depth=9
+RelativeToInstruction(name=WCSH, otherPoint=PKS, deltaX=204, deltaY=-26) depth=9
+OutsideInstruction(name=SKGCM, firstPoint=WVFM, secondPoint=VVFSPV) depth=9
+BetweenInstruction(name=CBPSK, firstPoint=HPJ, secondPoint=HNRC) depth=9
+OutsideInstruction(name=HPJ, firstPoint=CBPSK, secondPoint=HNRC) depth=9
+OutsideInstruction(name=JGQWHV, firstPoint=VFWDG, secondPoint=VNT) depth=9
+OutsideInstruction(name=VNT, firstPoint=VFWDG, secondPoint=JGQWHV) depth=9
+OutsideInstruction(name=PKRDM, firstPoint=DF, secondPoint=FWBR) depth=9
+OutsideInstruction(name=FWBR, firstPoint=DF, secondPoint=PKRDM) depth=9
+BetweenInstruction(name=TFVH, firstPoint=RRMVN, secondPoint=PWJJ) depth=9
+RelativeToInstruction(name=TFVH, otherPoint=SWVGMN, deltaX=262, deltaY=209) depth=9
+OutsideInstruction(name=GKRJ, firstPoint=KNKKQ, secondPoint=TQKSNP) depth=9
+OutsideInstruction(name=GDT, firstPoint=BKSNR, secondPoint=WCSH) depth=9
+OutsideInstruction(name=WCSH, firstPoint=BKSNR, secondPoint=GDT) depth=9
+RelativeToInstruction(name=CM, otherPoint=SSH, deltaX=30, deltaY=106) depth=9
+RelativeToInstruction(name=CM, otherPoint=RQVDNC, deltaX=38, deltaY=-28) depth=9
+RelativeToInstruction(name=JGQWHV, otherPoint=DFFQGT, deltaX=112, deltaY=232) depth=9
+OutsideInstruction(name=BSSQ, firstPoint=QQ, secondPoint=FMFJJP) depth=9
+OutsideInstruction(name=FMFJJP, firstPoint=QQ, secondPoint=BSSQ) depth=9
+RelativeToInstruction(name=PJR, otherPoint=FCTQM, deltaX=41, deltaY=-190) depth=9
+OutsideInstruction(name=PCG, firstPoint=KHBC, secondPoint=GDV) depth=9
+RelativeToInstruction(name=FMFJJP, otherPoint=RPMBNS, deltaX=132, deltaY=96) depth=9
+BetweenInstruction(name=PCG, firstPoint=CKPDGJ, secondPoint=RGFVWG) depth=9
+BetweenInstruction(name=JWHDJT, firstPoint=RCQQ, secondPoint=QJTWT) depth=9
+OutsideInstruction(name=QJTWT, firstPoint=JWHDJT, secondPoint=RCQQ) depth=9
+RelativeToInstruction(name=GFKTQH, otherPoint=KW, deltaX=42, deltaY=125) depth=9
+BetweenInstruction(name=SPS, firstPoint=TDRRB, secondPoint=CPG) depth=9
+OutsideInstruction(name=MSWC, firstPoint=PMFRSW, secondPoint=VBNS) depth=9
+OutsideInstruction(name=VBNS, firstPoint=PMFRSW, secondPoint=MSWC) depth=9
+OutsideInstruction(name=DWKGM, firstPoint=SHV, secondPoint=BWSV) depth=9
+OutsideInstruction(name=BWSV, firstPoint=SHV, secondPoint=DWKGM) depth=9
+RelativeToInstruction(name=SJJSN, otherPoint=SSH, deltaX=-218, deltaY=95) depth=9
+RelativeToInstruction(name=CPK, otherPoint=WJQM, deltaX=-111, deltaY=139) depth=9
+OutsideInstruction(name=WWP, firstPoint=JC, secondPoint=QSMCBC) depth=9
+OutsideInstruction(name=QSMCBC, firstPoint=JC, secondPoint=WWP) depth=9
+RelativeToInstruction(name=JJC, otherPoint=TQBGCN, deltaX=62, deltaY=-106) depth=9
+RelativeToInstruction(name=MRTBSR, otherPoint=QCW, deltaX=-192, deltaY=84) depth=9
+RelativeToInstruction(name=PJR, otherPoint=TQGGS, deltaX=41, deltaY=-190) depth=9
+RelativeToInstruction(name=MRTBSR, otherPoint=QCW, deltaX=-192, deltaY=84) depth=9
+RelativeToInstruction(name=DJF, otherPoint=WQCRV, deltaX=-39, deltaY=-29) depth=9
+BetweenInstruction(name=CM, firstPoint=BHPJQS, secondPoint=MKK) depth=9
+RelativeToInstruction(name=SJJSN, otherPoint=SSH, deltaX=-218, deltaY=95) depth=9
+RelativeToInstruction(name=NPRB, otherPoint=MWJ, deltaX=-111, deltaY=139) depth=9
+RelativeToInstruction(name=VNT, otherPoint=PPWCGN, deltaX=112, deltaY=232) depth=9
+BetweenInstruction(name=DJF, firstPoint=TVCM, secondPoint=DDC) depth=9
+OutsideInstruction(name=DDC, firstPoint=DJF, secondPoint=TVCM) depth=9
+BetweenInstruction(name=PCG, firstPoint=PWKCWJ, secondPoint=VRHHRT) depth=9
+BetweenInstruction(name=QJGGW, firstPoint=SKGCM, secondPoint=PP) depth=9
+OutsideInstruction(name=SKGCM, firstPoint=QJGGW, secondPoint=PP) depth=9
+OutsideInstruction(name=FRRV, firstPoint=PKNQM, secondPoint=PCBH) depth=9
+OutsideInstruction(name=PCBH, firstPoint=PKNQM, secondPoint=FRRV) depth=9
+BetweenInstruction(name=QJGGW, firstPoint=PBGPTP, secondPoint=JCTPCQ) depth=9
+OutsideInstruction(name=CPK, firstPoint=WB, secondPoint=NPRB) depth=9
+OutsideInstruction(name=NPRB, firstPoint=WB, secondPoint=CPK) depth=9
+BetweenInstruction(name=GSQC, firstPoint=HRKSMJ, secondPoint=F) depth=9
+RelativeToInstruction(name=DWH, otherPoint=QGK, deltaX=42, deltaY=125) depth=9
+OutsideInstruction(name=PCG, firstPoint=VG, secondPoint=SMSWWQ) depth=9
+RelativeToInstruction(name=QSMCBC, otherPoint=FBMP, deltaX=194, deltaY=-112) depth=9
+RelativeToInstruction(name=FRRV, otherPoint=TFMSV, deltaX=22, deltaY=-323) depth=9
+OutsideInstruction(name=BNFMB, firstPoint=MVJV, secondPoint=HKQCW) depth=9
+OutsideInstruction(name=HKQCW, firstPoint=MVJV, secondPoint=BNFMB) depth=9
+RelativeToInstruction(name=CBPSK, otherPoint=GPJ, deltaX=-422, deltaY=-21) depth=9
+BetweenInstruction(name=JWHDJT, firstPoint=RCQQ, secondPoint=QJTWT) depth=9
+OutsideInstruction(name=QJTWT, firstPoint=JWHDJT, secondPoint=RCQQ) depth=9
+OutsideInstruction(name=JJC, firstPoint=KFCN, secondPoint=NRKKH) depth=9
+OutsideInstruction(name=NRKKH, firstPoint=KFCN, secondPoint=JJC) depth=9
+OutsideInstruction(name=DJF, firstPoint=QHS, secondPoint=FSFKK) depth=9
+OutsideInstruction(name=FWBR, firstPoint=SMPNHH, secondPoint=CPVMCJ) depth=9
+RelativeToInstruction(name=STND, otherPoint=TM, deltaX=262, deltaY=19) depth=9
+BetweenInstruction(name=DJF, firstPoint=WJQM, secondPoint=MWJ) depth=9
+OutsideInstruction(name=GSQC, firstPoint=HDH, secondPoint=JGPSRJ) depth=9
+RelativeToInstruction(name=GDT, otherPoint=VHBPMW, deltaX=204, deltaY=-26) depth=9
+OutsideInstruction(name=HWKTRG, firstPoint=PCWBWW, secondPoint=VSSDG) depth=9
+OutsideInstruction(name=VSSDG, firstPoint=PCWBWW, secondPoint=HWKTRG) depth=9
+RelativeToInstruction(name=PCBH, otherPoint=DT, deltaX=22, deltaY=-323) depth=9
+OutsideInstruction(name=MNWDFW, firstPoint=BK, secondPoint=HPD) depth=9
+OutsideInstruction(name=HPD, firstPoint=BK, secondPoint=MNWDFW) depth=9
+BetweenInstruction(name=WMC, firstPoint=DJSC, secondPoint=VMQD) depth=9
+OutsideInstruction(name=DJSC, firstPoint=WMC, secondPoint=VMQD) depth=9
+OutsideInstruction(name=MNWDFW, firstPoint=BK, secondPoint=HPD) depth=9
+OutsideInstruction(name=HPD, firstPoint=BK, secondPoint=MNWDFW) depth=9
+BetweenInstruction(name=FM, firstPoint=QQ, secondPoint=JSSS) depth=9
+OutsideInstruction(name=JSSS, firstPoint=FM, secondPoint=QQ) depth=9
+BetweenInstruction(name=RGFVWG, firstPoint=RRDWDR, secondPoint=QMF) depth=10
+OutsideInstruction(name=NQMCBS, firstPoint=FDRG, secondPoint=QWPQTR) depth=10
+RelativeToInstruction(name=JQJ, otherPoint=TRHRHV, deltaX=89, deltaY=174) depth=10
+OutsideInstruction(name=PM, firstPoint=SKGCM, secondPoint=RMCFR) depth=10
+OutsideInstruction(name=RMCFR, firstPoint=SKGCM, secondPoint=PM) depth=10
+OutsideInstruction(name=GP, firstPoint=HVWMH, secondPoint=BDDK) depth=10
+OutsideInstruction(name=BDDK, firstPoint=HVWMH, secondPoint=GP) depth=10
+OutsideInstruction(name=FCTQM, firstPoint=NP, secondPoint=GWBCT) depth=10
+OutsideInstruction(name=FCTQM, firstPoint=NP, secondPoint=GWBCT) depth=10
+RelativeToInstruction(name=SNNF, otherPoint=DJMG, deltaX=77, deltaY=253) depth=10
+BetweenInstruction(name=RMCFR, firstPoint=HKGFJP, secondPoint=RKS) depth=10
+OutsideInstruction(name=MCNRF, firstPoint=PKRDM, secondPoint=RHS) depth=10
+OutsideInstruction(name=RHS, firstPoint=PKRDM, secondPoint=MCNRF) depth=10
+RelativeToInstruction(name=BHPJQS, otherPoint=VPCQK, deltaX=-90, deltaY=-252) depth=10
+OutsideInstruction(name=WTBSQ, firstPoint=FJBD, secondPoint=VGGDFJ) depth=10
+BetweenInstruction(name=WNB, firstPoint=BNFMB, secondPoint=HKQCW) depth=10
+RelativeToInstruction(name=SKJ, otherPoint=RNDJPP, deltaX=-174, deltaY=204) depth=10
+BetweenInstruction(name=QHS, firstPoint=JG, secondPoint=MV) depth=10
+BetweenInstruction(name=NQMCBS, firstPoint=GFMRK, secondPoint=WG) depth=10
+OutsideInstruction(name=GFMRK, firstPoint=NQMCBS, secondPoint=WG) depth=10
+OutsideInstruction(name=RMCFR, firstPoint=VB, secondPoint=TSDN) depth=10
+RelativeToInstruction(name=WQCRV, otherPoint=DJF, deltaX=39, deltaY=29) depth=10
+OutsideInstruction(name=SNNF, firstPoint=KPDHJ, secondPoint=JB) depth=10
+BetweenInstruction(name=SKHQ, firstPoint=FVPD, secondPoint=PSKN) depth=10
+OutsideInstruction(name=FVPD, firstPoint=SKHQ, secondPoint=PSKN) depth=10
+RelativeToInstruction(name=SNNF, otherPoint=TK, deltaX=-111, deltaY=-171) depth=10
+BetweenInstruction(name=SNNF, firstPoint=BMV, secondPoint=FWBR) depth=10
+OutsideInstruction(name=BMV, firstPoint=SNNF, secondPoint=FWBR) depth=10
+BetweenInstruction(name=SKJ, firstPoint=FCDBN, secondPoint=NV) depth=10
+BetweenInstruction(name=MFVBG, firstPoint=KFRD, secondPoint=QCHWH) depth=10
+BetweenInstruction(name=KHBC, firstPoint=GDV, secondPoint=PCG) depth=10
+OutsideInstruction(name=GDV, firstPoint=KHBC, secondPoint=PCG) depth=10
+RelativeToInstruction(name=RQVDNC, otherPoint=CM, deltaX=-38, deltaY=28) depth=10
+RelativeToInstruction(name=GP, otherPoint=MSWC, deltaX=203, deltaY=140) depth=10
+RelativeToInstruction(name=BDDK, otherPoint=VBNS, deltaX=203, deltaY=140) depth=10
+OutsideInstruction(name=SNNF, firstPoint=KDH, secondPoint=KQRMV) depth=10
+BetweenInstruction(name=SKHQ, firstPoint=PSKN, secondPoint=FVPD) depth=10
+OutsideInstruction(name=FVPD, firstPoint=SKHQ, secondPoint=PSKN) depth=10
+BetweenInstruction(name=VG, firstPoint=PCG, secondPoint=SMSWWQ) depth=10
+OutsideInstruction(name=SMSWWQ, firstPoint=VG, secondPoint=PCG) depth=10
+BetweenInstruction(name=MFVBG, firstPoint=MTFF, secondPoint=BWSV) depth=10
+OutsideInstruction(name=MTFF, firstPoint=MFVBG, secondPoint=BWSV) depth=10
+BetweenInstruction(name=BKSNR, firstPoint=RNV, secondPoint=CSM) depth=10
+OutsideInstruction(name=PSCN, firstPoint=DGQ, secondPoint=RFFS) depth=10
+RelativeToInstruction(name=RMCFR, otherPoint=FHFPTC, deltaX=-200, deltaY=80) depth=10
+BetweenInstruction(name=RMCFR, firstPoint=SG, secondPoint=RFG) depth=10
+RelativeToInstruction(name=JQJ, otherPoint=TRHRHV, deltaX=89, deltaY=174) depth=10
+BetweenInstruction(name=JRTG, firstPoint=FHMFPP, secondPoint=CDWQK) depth=10
+OutsideInstruction(name=CDWQK, firstPoint=JRTG, secondPoint=FHMFPP) depth=10
+RelativeToInstruction(name=RB, otherPoint=DDC, deltaX=213, deltaY=54) depth=10
+BetweenInstruction(name=SVP, firstPoint=QSMCBC, secondPoint=HKD) depth=10
+OutsideInstruction(name=HKD, firstPoint=SVP, secondPoint=QSMCBC) depth=10
+BetweenInstruction(name=SMPNHH, firstPoint=CPVMCJ, secondPoint=FWBR) depth=10
+OutsideInstruction(name=CPVMCJ, firstPoint=SMPNHH, secondPoint=FWBR) depth=10
+BetweenInstruction(name=RB, firstPoint=VMSHP, secondPoint=BTNDKD) depth=10
+OutsideInstruction(name=DT, firstPoint=NFTN, secondPoint=TFMSV) depth=10
+OutsideInstruction(name=TFMSV, firstPoint=NFTN, secondPoint=DT) depth=10
+BetweenInstruction(name=JQJ, firstPoint=GKVFVT, secondPoint=VCJV) depth=10
+BetweenInstruction(name=JQJ, firstPoint=FHMFPP, secondPoint=CDWQK) depth=10
+OutsideInstruction(name=CDWQK, firstPoint=JQJ, secondPoint=FHMFPP) depth=10
+BetweenInstruction(name=WVFM, firstPoint=SKGCM, secondPoint=VVFSPV) depth=10
+OutsideInstruction(name=VVFSPV, firstPoint=WVFM, secondPoint=SKGCM) depth=10
+BetweenInstruction(name=WNB, firstPoint=DHHP, secondPoint=MMD) depth=10
+BetweenInstruction(name=VFWDG, firstPoint=VNT, secondPoint=JGQWHV) depth=10
+RelativeToInstruction(name=FCTQM, otherPoint=FQCG, deltaX=-241, deltaY=200) depth=10
+RelativeToInstruction(name=VVFSPV, otherPoint=SWDPD, deltaX=89, deltaY=-11) depth=10
+RelativeToInstruction(name=SWVGMN, otherPoint=TFVH, deltaX=-262, deltaY=-209) depth=10
+BetweenInstruction(name=KNKKQ, firstPoint=GKRJ, secondPoint=TQKSNP) depth=10
+OutsideInstruction(name=TQKSNP, firstPoint=KNKKQ, secondPoint=GKRJ) depth=10
+RelativeToInstruction(name=BMV, otherPoint=DNV, deltaX=-4, deltaY=95) depth=10
+BetweenInstruction(name=BKSNR, firstPoint=WCSH, secondPoint=GDT) depth=10
+RelativeToInstruction(name=RQVDNC, otherPoint=CM, deltaX=-38, deltaY=28) depth=10
+OutsideInstruction(name=FBMP, firstPoint=WRGRRP, secondPoint=HMHQPM) depth=10
+RelativeToInstruction(name=FCTQM, otherPoint=PJR, deltaX=-41, deltaY=190) depth=10
+BetweenInstruction(name=KHBC, firstPoint=PCG, secondPoint=GDV) depth=10
+OutsideInstruction(name=GDV, firstPoint=KHBC, secondPoint=PCG) depth=10
+RelativeToInstruction(name=RPMBNS, otherPoint=FMFJJP, deltaX=-132, deltaY=-96) depth=10
+BetweenInstruction(name=GPJ, firstPoint=RNGFDJ, secondPoint=CKNS) depth=10
+RelativeToInstruction(name=RHS, otherPoint=HRKSMJ, deltaX=110, deltaY=120) depth=10
+RelativeToInstruction(name=HRKSMJ, otherPoint=RHS, deltaX=-110, deltaY=-120) depth=10
+OutsideInstruction(name=RGFVWG, firstPoint=PCG, secondPoint=CKPDGJ) depth=10
+OutsideInstruction(name=CKPDGJ, firstPoint=PCG, secondPoint=RGFVWG) depth=10
+OutsideInstruction(name=WTBSQ, firstPoint=FJBD, secondPoint=VGGDFJ) depth=10
+OutsideInstruction(name=RMCFR, firstPoint=VB, secondPoint=TSDN) depth=10
+RelativeToInstruction(name=NQMCBS, otherPoint=DNWBD, deltaX=-280, deltaY=-42) depth=10
+RelativeToInstruction(name=KW, otherPoint=GFKTQH, deltaX=-42, deltaY=-125) depth=10
+BetweenInstruction(name=KNKKQ, firstPoint=TQKSNP, secondPoint=SMRV) depth=10
+OutsideInstruction(name=TQKSNP, firstPoint=KNKKQ, secondPoint=SMRV) depth=10
+RelativeToInstruction(name=HKD, otherPoint=HMHQPM, deltaX=194, deltaY=-112) depth=10
+RelativeToInstruction(name=SNNF, otherPoint=TK, deltaX=-111, deltaY=-171) depth=10
+RelativeToInstruction(name=FCTQM, otherPoint=QNC, deltaX=24, deltaY=-338) depth=10
+RelativeToInstruction(name=F, otherPoint=MCNRF, deltaX=-110, deltaY=-120) depth=10
+RelativeToInstruction(name=MCNRF, otherPoint=F, deltaX=110, deltaY=120) depth=10
+RelativeToInstruction(name=WJQM, otherPoint=CPK, deltaX=111, deltaY=-139) depth=10
+BetweenInstruction(name=SWVGMN, firstPoint=WWVKH, secondPoint=GTP) depth=10
+RelativeToInstruction(name=SVP, otherPoint=PSSQB, deltaX=-22, deltaY=207) depth=10
+RelativeToInstruction(name=MKK, otherPoint=QSPR, deltaX=-90, deltaY=-252) depth=10
+RelativeToInstruction(name=WQCRV, otherPoint=DJF, deltaX=39, deltaY=29) depth=10
+OutsideInstruction(name=MKK, firstPoint=CM, secondPoint=BHPJQS) depth=10
+OutsideInstruction(name=BHPJQS, firstPoint=CM, secondPoint=MKK) depth=10
+RelativeToInstruction(name=RMCFR, otherPoint=FHFPTC, deltaX=-200, deltaY=80) depth=10
+OutsideInstruction(name=KW, firstPoint=BFQCG, secondPoint=QGK) depth=10
+OutsideInstruction(name=QGK, firstPoint=BFQCG, secondPoint=KW) depth=10
+RelativeToInstruction(name=MWJ, otherPoint=NPRB, deltaX=111, deltaY=-139) depth=10
+BetweenInstruction(name=QHS, firstPoint=WSB, secondPoint=HMFWQQ) depth=10
+OutsideInstruction(name=SNNF, firstPoint=KPDHJ, secondPoint=JB) depth=10
+RelativeToInstruction(name=VFWDG, otherPoint=QCHWH, deltaX=94, deltaY=-244) depth=10
+RelativeToInstruction(name=FCTQM, otherPoint=QNC, deltaX=24, deltaY=-338) depth=10
+OutsideInstruction(name=JCTPCQ, firstPoint=QJGGW, secondPoint=PBGPTP) depth=10
+OutsideInstruction(name=PBGPTP, firstPoint=QJGGW, secondPoint=JCTPCQ) depth=10
+RelativeToInstruction(name=MTFF, otherPoint=FGHNDD, deltaX=-99, deltaY=13) depth=10
+OutsideInstruction(name=F, firstPoint=GSQC, secondPoint=HRKSMJ) depth=10
+OutsideInstruction(name=HRKSMJ, firstPoint=GSQC, secondPoint=F) depth=10
+RelativeToInstruction(name=QGK, otherPoint=DWH, deltaX=-42, deltaY=-125) depth=10
+BetweenInstruction(name=VG, firstPoint=SMSWWQ, secondPoint=PCG) depth=10
+OutsideInstruction(name=SMSWWQ, firstPoint=VG, secondPoint=PCG) depth=10
+RelativeToInstruction(name=FBMP, otherPoint=QSMCBC, deltaX=-194, deltaY=112) depth=10
+RelativeToInstruction(name=TFMSV, otherPoint=FRRV, deltaX=-22, deltaY=323) depth=10
+RelativeToInstruction(name=GPJ, otherPoint=CBPSK, deltaX=422, deltaY=21) depth=10
+BetweenInstruction(name=KFCN, firstPoint=NRKKH, secondPoint=JJC) depth=10
+RelativeToInstruction(name=JQJ, otherPoint=NGJN, deltaX=23, deltaY=-44) depth=10
+BetweenInstruction(name=QHS, firstPoint=FSFKK, secondPoint=DJF) depth=10
+OutsideInstruction(name=FSFKK, firstPoint=QHS, secondPoint=DJF) depth=10
+BetweenInstruction(name=SMPNHH, firstPoint=CPVMCJ, secondPoint=FWBR) depth=10
+OutsideInstruction(name=CPVMCJ, firstPoint=SMPNHH, secondPoint=FWBR) depth=10
+RelativeToInstruction(name=JQJ, otherPoint=NGJN, deltaX=23, deltaY=-44) depth=10
+OutsideInstruction(name=MWJ, firstPoint=DJF, secondPoint=WJQM) depth=10
+OutsideInstruction(name=WJQM, firstPoint=DJF, secondPoint=MWJ) depth=10
+BetweenInstruction(name=PCWBWW, firstPoint=VSSDG, secondPoint=HWKTRG) depth=10
+RelativeToInstruction(name=DT, otherPoint=PCBH, deltaX=-22, deltaY=323) depth=10
+OutsideInstruction(name=PBGPTP, firstPoint=VTW, secondPoint=JCTPCQ) depth=10
+OutsideInstruction(name=JCTPCQ, firstPoint=VTW, secondPoint=PBGPTP) depth=10
+OutsideInstruction(name=QMF, firstPoint=RGFVWG, secondPoint=RRDWDR) depth=11
+OutsideInstruction(name=RRDWDR, firstPoint=RGFVWG, secondPoint=QMF) depth=11
+BetweenInstruction(name=FDRG, firstPoint=QWPQTR, secondPoint=NQMCBS) depth=11
+OutsideInstruction(name=QWPQTR, firstPoint=FDRG, secondPoint=NQMCBS) depth=11
+RelativeToInstruction(name=TRHRHV, otherPoint=JQJ, deltaX=-89, deltaY=-174) depth=11
+BetweenInstruction(name=HVWMH, firstPoint=BDDK, secondPoint=GP) depth=11
+BetweenInstruction(name=NP, firstPoint=GWBCT, secondPoint=FCTQM) depth=11
+OutsideInstruction(name=GWBCT, firstPoint=NP, secondPoint=FCTQM) depth=11
+BetweenInstruction(name=NP, firstPoint=FCTQM, secondPoint=GWBCT) depth=11
+OutsideInstruction(name=GWBCT, firstPoint=NP, secondPoint=FCTQM) depth=11
+RelativeToInstruction(name=DJMG, otherPoint=SNNF, deltaX=-77, deltaY=-253) depth=11
+OutsideInstruction(name=RKS, firstPoint=RMCFR, secondPoint=HKGFJP) depth=11
+OutsideInstruction(name=HKGFJP, firstPoint=RMCFR, secondPoint=RKS) depth=11
+RelativeToInstruction(name=FHFPTC, otherPoint=JF, deltaX=156, deltaY=-234) depth=11
+OutsideInstruction(name=MV, firstPoint=WSBH, secondPoint=MDWMF) depth=11
+OutsideInstruction(name=VCJV, firstPoint=CJM, secondPoint=GKVFVT) depth=11
+OutsideInstruction(name=GKVFVT, firstPoint=CJM, secondPoint=VCJV) depth=11
+RelativeToInstruction(name=VPCQK, otherPoint=BHPJQS, deltaX=90, deltaY=252) depth=11
+RelativeToInstruction(name=PSSQB, otherPoint=FK, deltaX=262, deltaY=45) depth=11
+RelativeToInstruction(name=JG, otherPoint=CDRGKJ, deltaX=89, deltaY=114) depth=11
+BetweenInstruction(name=FJBD, firstPoint=VGGDFJ, secondPoint=WTBSQ) depth=11
+OutsideInstruction(name=VGGDFJ, firstPoint=FJBD, secondPoint=WTBSQ) depth=11
+OutsideInstruction(name=MV, firstPoint=WSBH, secondPoint=MDWMF) depth=11
+RelativeToInstruction(name=FDRG, otherPoint=BFKQPH, deltaX=131, deltaY=30) depth=11
+OutsideInstruction(name=MV, firstPoint=QHS, secondPoint=JG) depth=11
+OutsideInstruction(name=JG, firstPoint=QHS, secondPoint=MV) depth=11
+BetweenInstruction(name=VB, firstPoint=RMCFR, secondPoint=TSDN) depth=11
+OutsideInstruction(name=TSDN, firstPoint=VB, secondPoint=RMCFR) depth=11
+BetweenInstruction(name=KPDHJ, firstPoint=JB, secondPoint=SNNF) depth=11
+OutsideInstruction(name=JB, firstPoint=KPDHJ, secondPoint=SNNF) depth=11
+OutsideInstruction(name=WSB, firstPoint=CG, secondPoint=TSK) depth=11
+RelativeToInstruction(name=TK, otherPoint=SNNF, deltaX=111, deltaY=171) depth=11
+RelativeToInstruction(name=FGHNDD, otherPoint=WBSVVC, deltaX=99, deltaY=-13) depth=11
+OutsideInstruction(name=NV, firstPoint=SKJ, secondPoint=FCDBN) depth=11
+OutsideInstruction(name=FCDBN, firstPoint=SKJ, secondPoint=NV) depth=11
+OutsideInstruction(name=QCHWH, firstPoint=MFVBG, secondPoint=KFRD) depth=11
+OutsideInstruction(name=KFRD, firstPoint=MFVBG, secondPoint=QCHWH) depth=11
+BetweenInstruction(name=BFQCG, firstPoint=DPSWTJ, secondPoint=PSKP) depth=11
+OutsideInstruction(name=RNGFDJ, firstPoint=SVHQJM, secondPoint=CDB) depth=11
+BetweenInstruction(name=KFRD, firstPoint=HSHMJ, secondPoint=RFBG) depth=11
+OutsideInstruction(name=RNV, firstPoint=TBBFD, secondPoint=CSM) depth=11
+OutsideInstruction(name=CSM, firstPoint=TBBFD, secondPoint=RNV) depth=11
+BetweenInstruction(name=KDH, firstPoint=KQRMV, secondPoint=SNNF) depth=11
+OutsideInstruction(name=KQRMV, firstPoint=KDH, secondPoint=SNNF) depth=11
+OutsideInstruction(name=JG, firstPoint=HN, secondPoint=MPMRF) depth=11
+RelativeToInstruction(name=RRDWDR, otherPoint=GWSV, deltaX=-327, deltaY=-236) depth=11
+RelativeToInstruction(name=SMRV, otherPoint=MK, deltaX=86, deltaY=50) depth=11
+OutsideInstruction(name=FQCG, firstPoint=KJMGVG, secondPoint=QQNCBD) depth=11
+OutsideInstruction(name=CSM, firstPoint=BKSNR, secondPoint=RNV) depth=11
+OutsideInstruction(name=RNV, firstPoint=BKSNR, secondPoint=CSM) depth=11
+BetweenInstruction(name=DGQ, firstPoint=RFFS, secondPoint=PSCN) depth=11
+OutsideInstruction(name=RFFS, firstPoint=DGQ, secondPoint=PSCN) depth=11
+RelativeToInstruction(name=FHFPTC, otherPoint=RMCFR, deltaX=200, deltaY=-80) depth=11
+OutsideInstruction(name=RFG, firstPoint=RMCFR, secondPoint=SG) depth=11
+OutsideInstruction(name=SG, firstPoint=RMCFR, secondPoint=RFG) depth=11
+RelativeToInstruction(name=FDRG, otherPoint=WCGCT, deltaX=-16, deltaY=242) depth=11
+OutsideInstruction(name=JG, firstPoint=HN, secondPoint=MPMRF) depth=11
+BetweenInstruction(name=KDH, firstPoint=WDCJV, secondPoint=KQRMV) depth=11
+OutsideInstruction(name=KQRMV, firstPoint=KDH, secondPoint=WDCJV) depth=11
+RelativeToInstruction(name=TRHRHV, otherPoint=JQJ, deltaX=-89, deltaY=-174) depth=11
+RelativeToInstruction(name=FDRG, otherPoint=WCGCT, deltaX=-16, deltaY=242) depth=11
+OutsideInstruction(name=RFG, firstPoint=SVHQJM, secondPoint=SG) depth=11
+OutsideInstruction(name=SG, firstPoint=SVHQJM, secondPoint=RFG) depth=11
+RelativeToInstruction(name=DNV, otherPoint=RV, deltaX=-68, deltaY=104) depth=11
+OutsideInstruction(name=BTNDKD, firstPoint=RB, secondPoint=VMSHP) depth=11
+OutsideInstruction(name=VMSHP, firstPoint=RB, secondPoint=BTNDKD) depth=11
+BetweenInstruction(name=NFTN, firstPoint=TFMSV, secondPoint=DT) depth=11
+RelativeToInstruction(name=WWVKH, otherPoint=QFPG, deltaX=5, deltaY=117) depth=11
+OutsideInstruction(name=VCJV, firstPoint=JQJ, secondPoint=GKVFVT) depth=11
+OutsideInstruction(name=GKVFVT, firstPoint=JQJ, secondPoint=VCJV) depth=11
+OutsideInstruction(name=MMD, firstPoint=WNB, secondPoint=DHHP) depth=11
+OutsideInstruction(name=DHHP, firstPoint=WNB, secondPoint=MMD) depth=11
+OutsideInstruction(name=HMFWQQ, firstPoint=QQNCBD, secondPoint=NK) depth=11
+RelativeToInstruction(name=FQCG, otherPoint=FCTQM, deltaX=241, deltaY=-200) depth=11
+RelativeToInstruction(name=SWDPD, otherPoint=VVFSPV, deltaX=-89, deltaY=11) depth=11
+RelativeToInstruction(name=BTNDKD, otherPoint=VR, deltaX=-189, deltaY=-33) depth=11
+RelativeToInstruction(name=SMRV, otherPoint=MK, deltaX=86, deltaY=50) depth=11
+RelativeToInstruction(name=VMSHP, otherPoint=CRRJWW, deltaX=-189, deltaY=-33) depth=11
+OutsideInstruction(name=RFFS, firstPoint=DPHCS, secondPoint=BMHQJ) depth=11
+RelativeToInstruction(name=DNV, otherPoint=BMV, deltaX=4, deltaY=-95) depth=11
+BetweenInstruction(name=WRGRRP, firstPoint=FBMP, secondPoint=HMHQPM) depth=11
+OutsideInstruction(name=HMHQPM, firstPoint=WRGRRP, secondPoint=FBMP) depth=11
+RelativeToInstruction(name=JG, otherPoint=CDRGKJ, deltaX=89, deltaY=114) depth=11
+OutsideInstruction(name=DGQ, firstPoint=FQ, secondPoint=GD) depth=11
+OutsideInstruction(name=CKNS, firstPoint=GPJ, secondPoint=RNGFDJ) depth=11
+OutsideInstruction(name=RNGFDJ, firstPoint=GPJ, secondPoint=CKNS) depth=11
+OutsideInstruction(name=DNWBD, firstPoint=SWSVVN, secondPoint=BPF) depth=11
+BetweenInstruction(name=FJBD, firstPoint=WTBSQ, secondPoint=VGGDFJ) depth=11
+OutsideInstruction(name=VGGDFJ, firstPoint=FJBD, secondPoint=WTBSQ) depth=11
+BetweenInstruction(name=VB, firstPoint=TSDN, secondPoint=RMCFR) depth=11
+OutsideInstruction(name=TSDN, firstPoint=VB, secondPoint=RMCFR) depth=11
+RelativeToInstruction(name=MMD, otherPoint=KRJ, deltaX=-241, deltaY=94) depth=11
+RelativeToInstruction(name=DNWBD, otherPoint=NQMCBS, deltaX=280, deltaY=42) depth=11
+RelativeToInstruction(name=FCDBN, otherPoint=HSHMJ, deltaX=-272, deltaY=-237) depth=11
+OutsideInstruction(name=SMRV, firstPoint=KNKKQ, secondPoint=TQKSNP) depth=11
+RelativeToInstruction(name=HMHQPM, otherPoint=HKD, deltaX=-194, deltaY=112) depth=11
+RelativeToInstruction(name=QMF, otherPoint=BVV, deltaX=-327, deltaY=-236) depth=11
+RelativeToInstruction(name=TK, otherPoint=SNNF, deltaX=111, deltaY=171) depth=11
+RelativeToInstruction(name=QNC, otherPoint=FCTQM, deltaX=-24, deltaY=338) depth=11
+BetweenInstruction(name=CKNS, firstPoint=BNJ, secondPoint=WSHPHQ) depth=11
+OutsideInstruction(name=GTP, firstPoint=SWVGMN, secondPoint=WWVKH) depth=11
+OutsideInstruction(name=WWVKH, firstPoint=SWVGMN, secondPoint=GTP) depth=11
+RelativeToInstruction(name=PSSQB, otherPoint=SVP, deltaX=22, deltaY=-207) depth=11
+RelativeToInstruction(name=QSPR, otherPoint=MKK, deltaX=90, deltaY=252) depth=11
+RelativeToInstruction(name=GTP, otherPoint=SP, deltaX=5, deltaY=117) depth=11
+RelativeToInstruction(name=FHFPTC, otherPoint=RMCFR, deltaX=200, deltaY=-80) depth=11
+BetweenInstruction(name=BFQCG, firstPoint=QGK, secondPoint=KW) depth=11
+OutsideInstruction(name=HMFWQQ, firstPoint=QHS, secondPoint=WSB) depth=11
+OutsideInstruction(name=WSB, firstPoint=QHS, secondPoint=HMFWQQ) depth=11
+BetweenInstruction(name=SMRV, firstPoint=JHKT, secondPoint=JRFK) depth=11
+BetweenInstruction(name=KPDHJ, firstPoint=JB, secondPoint=SNNF) depth=11
+OutsideInstruction(name=JB, firstPoint=KPDHJ, secondPoint=SNNF) depth=11
+RelativeToInstruction(name=QCHWH, otherPoint=VFWDG, deltaX=-94, deltaY=244) depth=11
+RelativeToInstruction(name=QNC, otherPoint=FCTQM, deltaX=-24, deltaY=338) depth=11
+RelativeToInstruction(name=FGHNDD, otherPoint=MTFF, deltaX=99, deltaY=-13) depth=11
+OutsideInstruction(name=VMSHP, firstPoint=VTJG, secondPoint=QCDN) depth=11
+RelativeToInstruction(name=NV, otherPoint=RFBG, deltaX=-272, deltaY=-237) depth=11
+RelativeToInstruction(name=QWPQTR, otherPoint=BPF, deltaX=-280, deltaY=-42) depth=11
+RelativeToInstruction(name=SG, otherPoint=GJTJQ, deltaX=35, deltaY=-124) depth=11
+OutsideInstruction(name=VPCQK, firstPoint=HTQVH, secondPoint=QSPR) depth=11
+OutsideInstruction(name=QSPR, firstPoint=HTQVH, secondPoint=VPCQK) depth=11
+BetweenInstruction(name=BFQCG, firstPoint=DPSWTJ, secondPoint=PSKP) depth=11
+OutsideInstruction(name=HKGFJP, firstPoint=TWFB, secondPoint=RKS) depth=11
+OutsideInstruction(name=RKS, firstPoint=TWFB, secondPoint=HKGFJP) depth=11
+RelativeToInstruction(name=NGJN, otherPoint=JQJ, deltaX=-23, deltaY=44) depth=11
+BetweenInstruction(name=DNV, firstPoint=SWDPD, secondPoint=QWJ) depth=11
+OutsideInstruction(name=SWDPD, firstPoint=DNV, secondPoint=QWJ) depth=11
+BetweenInstruction(name=NFTN, firstPoint=GMJJN, secondPoint=NJ) depth=11
+RelativeToInstruction(name=NGJN, otherPoint=JQJ, deltaX=-23, deltaY=44) depth=11
+RelativeToInstruction(name=FQCG, otherPoint=JNJPBN, deltaX=58, deltaY=-56) depth=11
+OutsideInstruction(name=SWDPD, firstPoint=VRKKFV, secondPoint=QSCBQG) depth=11
+OutsideInstruction(name=JG, firstPoint=JPT, secondPoint=QVPB) depth=11
+RelativeToInstruction(name=DHHP, otherPoint=NT, deltaX=-241, deltaY=94) depth=11
+RelativeToInstruction(name=DNV, otherPoint=RV, deltaX=-68, deltaY=104) depth=11
+OutsideInstruction(name=WSB, firstPoint=CG, secondPoint=TSK) depth=11
+BetweenInstruction(name=VTW, firstPoint=JCTPCQ, secondPoint=PBGPTP) depth=11
+RelativeToInstruction(name=FK, otherPoint=KVRJF, deltaX=-121, deltaY=132) depth=12
+RelativeToInstruction(name=WBSVVC, otherPoint=RNF, deltaX=10, deltaY=-133) depth=12
+OutsideInstruction(name=JNJPBN, firstPoint=KHQ, secondPoint=WFM) depth=12
+RelativeToInstruction(name=JF, otherPoint=FHFPTC, deltaX=-156, deltaY=234) depth=12
+BetweenInstruction(name=WSBH, firstPoint=MV, secondPoint=MDWMF) depth=12
+OutsideInstruction(name=MDWMF, firstPoint=WSBH, secondPoint=MV) depth=12
+BetweenInstruction(name=CJM, firstPoint=GKVFVT, secondPoint=VCJV) depth=12
+RelativeToInstruction(name=FK, otherPoint=PSSQB, deltaX=-262, deltaY=-45) depth=12
+RelativeToInstruction(name=CDRGKJ, otherPoint=JG, deltaX=-89, deltaY=-114) depth=12
+BetweenInstruction(name=WSBH, firstPoint=MV, secondPoint=MDWMF) depth=12
+OutsideInstruction(name=MDWMF, firstPoint=WSBH, secondPoint=MV) depth=12
+RelativeToInstruction(name=BFKQPH, otherPoint=FDRG, deltaX=-131, deltaY=-30) depth=12
+RelativeToInstruction(name=JRFK, otherPoint=BNJ, deltaX=119, deltaY=-146) depth=12
+RelativeToInstruction(name=BNJ, otherPoint=JRFK, deltaX=-119, deltaY=146) depth=12
+BetweenInstruction(name=CG, firstPoint=WSB, secondPoint=TSK) depth=12
+OutsideInstruction(name=TSK, firstPoint=CG, secondPoint=WSB) depth=12
+RelativeToInstruction(name=WBSVVC, otherPoint=FGHNDD, deltaX=-99, deltaY=13) depth=12
+RelativeToInstruction(name=TBBFD, otherPoint=RPRD, deltaX=-16, deltaY=96) depth=12
+OutsideInstruction(name=PSKP, firstPoint=BFQCG, secondPoint=DPSWTJ) depth=12
+OutsideInstruction(name=DPSWTJ, firstPoint=BFQCG, secondPoint=PSKP) depth=12
+RelativeToInstruction(name=NJ, otherPoint=WCT, deltaX=-371, deltaY=204) depth=12
+BetweenInstruction(name=SVHQJM, firstPoint=CDB, secondPoint=RNGFDJ) depth=12
+OutsideInstruction(name=CDB, firstPoint=SVHQJM, secondPoint=RNGFDJ) depth=12
+OutsideInstruction(name=RFBG, firstPoint=KFRD, secondPoint=HSHMJ) depth=12
+OutsideInstruction(name=HSHMJ, firstPoint=KFRD, secondPoint=RFBG) depth=12
+BetweenInstruction(name=TBBFD, firstPoint=CSM, secondPoint=RNV) depth=12
+BetweenInstruction(name=HN, firstPoint=MPMRF, secondPoint=JG) depth=12
+OutsideInstruction(name=MPMRF, firstPoint=HN, secondPoint=JG) depth=12
+BetweenInstruction(name=BMHQJ, firstPoint=FSVPF, secondPoint=QVGKGJ) depth=12
+RelativeToInstruction(name=GWSV, otherPoint=RRDWDR, deltaX=327, deltaY=236) depth=12
+RelativeToInstruction(name=MK, otherPoint=SMRV, deltaX=-86, deltaY=-50) depth=12
+RelativeToInstruction(name=TBBFD, otherPoint=RPRD, deltaX=-16, deltaY=96) depth=12
+BetweenInstruction(name=JPT, firstPoint=BGM, secondPoint=QVPB) depth=12
+OutsideInstruction(name=QVPB, firstPoint=JPT, secondPoint=BGM) depth=12
+BetweenInstruction(name=KJMGVG, firstPoint=QQNCBD, secondPoint=FQCG) depth=12
+OutsideInstruction(name=QQNCBD, firstPoint=KJMGVG, secondPoint=FQCG) depth=12
+RelativeToInstruction(name=WSHPHQ, otherPoint=JHKT, deltaX=-119, deltaY=146) depth=12
+RelativeToInstruction(name=JHKT, otherPoint=WSHPHQ, deltaX=119, deltaY=-146) depth=12
+BetweenInstruction(name=BFKQPH, firstPoint=CWPD, secondPoint=JRVTTH) depth=12
+RelativeToInstruction(name=WCGCT, otherPoint=FDRG, deltaX=16, deltaY=-242) depth=12
+BetweenInstruction(name=HN, firstPoint=JG, secondPoint=MPMRF) depth=12
+OutsideInstruction(name=MPMRF, firstPoint=HN, secondPoint=JG) depth=12
+OutsideInstruction(name=WDCJV, firstPoint=KDH, secondPoint=KQRMV) depth=12
+OutsideInstruction(name=SP, firstPoint=FQHBT, secondPoint=QFPG) depth=12
+OutsideInstruction(name=QFPG, firstPoint=FQHBT, secondPoint=SP) depth=12
+RelativeToInstruction(name=WCGCT, otherPoint=FDRG, deltaX=16, deltaY=-242) depth=12
+OutsideInstruction(name=NT, firstPoint=QPMCJJ, secondPoint=KRJ) depth=12
+OutsideInstruction(name=KRJ, firstPoint=QPMCJJ, secondPoint=NT) depth=12
+BetweenInstruction(name=SVHQJM, firstPoint=SG, secondPoint=RFG) depth=12
+RelativeToInstruction(name=RV, otherPoint=DNV, deltaX=68, deltaY=-104) depth=12
+OutsideInstruction(name=VTJG, firstPoint=DN, secondPoint=SSDKPM) depth=12
+OutsideInstruction(name=GWSV, firstPoint=FNBD, secondPoint=BVV) depth=12
+OutsideInstruction(name=BVV, firstPoint=FNBD, secondPoint=GWSV) depth=12
+RelativeToInstruction(name=QFPG, otherPoint=WWVKH, deltaX=-5, deltaY=-117) depth=12
+RelativeToInstruction(name=RFBG, otherPoint=JNGHQ, deltaX=-162, deltaY=307) depth=12
+BetweenInstruction(name=QQNCBD, firstPoint=NK, secondPoint=HMFWQQ) depth=12
+OutsideInstruction(name=NK, firstPoint=QQNCBD, secondPoint=HMFWQQ) depth=12
+OutsideInstruction(name=DPHCS, firstPoint=WHN, secondPoint=WNJ) depth=12
+RelativeToInstruction(name=VR, otherPoint=BTNDKD, deltaX=189, deltaY=33) depth=12
+RelativeToInstruction(name=MK, otherPoint=SMRV, deltaX=-86, deltaY=-50) depth=12
+RelativeToInstruction(name=CRRJWW, otherPoint=VMSHP, deltaX=189, deltaY=33) depth=12
+BetweenInstruction(name=DPHCS, firstPoint=BMHQJ, secondPoint=RFFS) depth=12
+OutsideInstruction(name=BMHQJ, firstPoint=DPHCS, secondPoint=RFFS) depth=12
+RelativeToInstruction(name=WBSVVC, otherPoint=VGJGW, deltaX=-28, deltaY=-113) depth=12
+RelativeToInstruction(name=WBSVVC, otherPoint=RNF, deltaX=10, deltaY=-133) depth=12
+BetweenInstruction(name=CJM, firstPoint=HTTR, secondPoint=FFQ) depth=12
+BetweenInstruction(name=BFKQPH, firstPoint=CWPD, secondPoint=JRVTTH) depth=12
+RelativeToInstruction(name=CDRGKJ, otherPoint=JG, deltaX=-89, deltaY=-114) depth=12
+BetweenInstruction(name=FQ, firstPoint=DGQ, secondPoint=GD) depth=12
+OutsideInstruction(name=GD, firstPoint=FQ, secondPoint=DGQ) depth=12
+RelativeToInstruction(name=FK, otherPoint=DBSP, deltaX=-132, deltaY=-209) depth=12
+OutsideInstruction(name=HTQVH, firstPoint=SFRRK, secondPoint=DN) depth=12
+BetweenInstruction(name=SWSVVN, firstPoint=BPF, secondPoint=DNWBD) depth=12
+OutsideInstruction(name=BPF, firstPoint=SWSVVN, secondPoint=DNWBD) depth=12
+RelativeToInstruction(name=KRJ, otherPoint=MMD, deltaX=241, deltaY=-94) depth=12
+BetweenInstruction(name=QQNCBD, firstPoint=TBBFD, secondPoint=NK) depth=12
+OutsideInstruction(name=NK, firstPoint=QQNCBD, secondPoint=TBBFD) depth=12
+OutsideInstruction(name=TBBFD, firstPoint=QQNCBD, secondPoint=NK) depth=12
+RelativeToInstruction(name=HSHMJ, otherPoint=FCDBN, deltaX=272, deltaY=237) depth=12
+RelativeToInstruction(name=BVV, otherPoint=QMF, deltaX=327, deltaY=236) depth=12
+RelativeToInstruction(name=WBSVVC, otherPoint=VGJGW, deltaX=-28, deltaY=-113) depth=12
+BetweenInstruction(name=FQ, firstPoint=TRMBPG, secondPoint=FMTVBF) depth=12
+OutsideInstruction(name=WSHPHQ, firstPoint=CKNS, secondPoint=BNJ) depth=12
+OutsideInstruction(name=BNJ, firstPoint=CKNS, secondPoint=WSHPHQ) depth=12
+OutsideInstruction(name=HTQVH, firstPoint=GPW, secondPoint=TFV) depth=12
+OutsideInstruction(name=CDB, firstPoint=SNG, secondPoint=DGP) depth=12
+RelativeToInstruction(name=JNJPBN, otherPoint=NBH, deltaX=-279, deltaY=88) depth=12
+OutsideInstruction(name=VR, firstPoint=NM, secondPoint=CRRJWW) depth=12
+OutsideInstruction(name=CRRJWW, firstPoint=NM, secondPoint=VR) depth=12
+RelativeToInstruction(name=SP, otherPoint=GTP, deltaX=-5, deltaY=-117) depth=12
+OutsideInstruction(name=WBSVVC, firstPoint=NFSTPJ, secondPoint=HGQGSR) depth=12
+BetweenInstruction(name=WDCJV, firstPoint=FJMJR, secondPoint=MQC) depth=12
+OutsideInstruction(name=JRFK, firstPoint=SMRV, secondPoint=JHKT) depth=12
+OutsideInstruction(name=JHKT, firstPoint=SMRV, secondPoint=JRFK) depth=12
+RelativeToInstruction(name=TBBFD, otherPoint=BTG, deltaX=211, deltaY=146) depth=12
+OutsideInstruction(name=JNJPBN, firstPoint=KHQ, secondPoint=WFM) depth=12
+BetweenInstruction(name=VTJG, firstPoint=PG, secondPoint=SKSFS) depth=12
+BetweenInstruction(name=VTJG, firstPoint=VMSHP, secondPoint=QCDN) depth=12
+OutsideInstruction(name=QCDN, firstPoint=VTJG, secondPoint=VMSHP) depth=12
+OutsideInstruction(name=BFKQPH, firstPoint=DRQQ, secondPoint=WMPGV) depth=12
+RelativeToInstruction(name=RFBG, otherPoint=NV, deltaX=272, deltaY=237) depth=12
+RelativeToInstruction(name=BPF, otherPoint=QWPQTR, deltaX=280, deltaY=42) depth=12
+RelativeToInstruction(name=GJTJQ, otherPoint=SG, deltaX=-35, deltaY=124) depth=12
+BetweenInstruction(name=HTQVH, firstPoint=QSPR, secondPoint=VPCQK) depth=12
+OutsideInstruction(name=PSKP, firstPoint=BFQCG, secondPoint=DPSWTJ) depth=12
+OutsideInstruction(name=DPSWTJ, firstPoint=BFQCG, secondPoint=PSKP) depth=12
+BetweenInstruction(name=TWFB, firstPoint=RKS, secondPoint=HKGFJP) depth=12
+RelativeToInstruction(name=FK, otherPoint=DBSP, deltaX=-132, deltaY=-209) depth=12
+RelativeToInstruction(name=GMJJN, otherPoint=PVHPF, deltaX=-371, deltaY=204) depth=12
+OutsideInstruction(name=QWJ, firstPoint=DNV, secondPoint=SWDPD) depth=12
+OutsideInstruction(name=NJ, firstPoint=NFTN, secondPoint=GMJJN) depth=12
+OutsideInstruction(name=GMJJN, firstPoint=NFTN, secondPoint=NJ) depth=12
+RelativeToInstruction(name=JNJPBN, otherPoint=FQCG, deltaX=-58, deltaY=56) depth=12
+BetweenInstruction(name=VRKKFV, firstPoint=QSCBQG, secondPoint=SWDPD) depth=12
+OutsideInstruction(name=QSCBQG, firstPoint=VRKKFV, secondPoint=SWDPD) depth=12
+BetweenInstruction(name=JPT, firstPoint=JG, secondPoint=QVPB) depth=12
+OutsideInstruction(name=QVPB, firstPoint=JPT, secondPoint=JG) depth=12
+RelativeToInstruction(name=NT, otherPoint=DHHP, deltaX=241, deltaY=-94) depth=12
+RelativeToInstruction(name=RV, otherPoint=DNV, deltaX=68, deltaY=-104) depth=12
+BetweenInstruction(name=CG, firstPoint=TSK, secondPoint=WSB) depth=12
+OutsideInstruction(name=TSK, firstPoint=CG, secondPoint=WSB) depth=12
+RelativeToInstruction(name=KVRJF, otherPoint=FK, deltaX=121, deltaY=-132) depth=13
+BetweenInstruction(name=DGP, firstPoint=SWSQBG, secondPoint=QKPPSS) depth=13
+RelativeToInstruction(name=PG, otherPoint=RNTFTB, deltaX=258, deltaY=-88) depth=13
+RelativeToInstruction(name=RNF, otherPoint=WBSVVC, deltaX=-10, deltaY=133) depth=13
+OutsideInstruction(name=DDQ, firstPoint=SHTNJR, secondPoint=BTQ) depth=13
+BetweenInstruction(name=KHQ, firstPoint=WFM, secondPoint=JNJPBN) depth=13
+OutsideInstruction(name=WFM, firstPoint=KHQ, secondPoint=JNJPBN) depth=13
+BetweenInstruction(name=FMTVBF, firstPoint=CCDT, secondPoint=GTNQC) depth=13
+RelativeToInstruction(name=SKSFS, otherPoint=HW, deltaX=258, deltaY=-88) depth=13
+RelativeToInstruction(name=MQC, otherPoint=VRBK, deltaX=295, deltaY=-119) depth=13
+OutsideInstruction(name=PVHPF, firstPoint=HRCWVM, secondPoint=WCT) depth=13
+OutsideInstruction(name=WCT, firstPoint=HRCWVM, secondPoint=PVHPF) depth=13
+RelativeToInstruction(name=RPRD, otherPoint=TBBFD, deltaX=16, deltaY=-96) depth=13
+RelativeToInstruction(name=WCT, otherPoint=NJ, deltaX=371, deltaY=-204) depth=13
+OutsideInstruction(name=QPMCJJ, firstPoint=MJG, secondPoint=NVN) depth=13
+OutsideInstruction(name=QVGKGJ, firstPoint=BMHQJ, secondPoint=FSVPF) depth=13
+OutsideInstruction(name=FSVPF, firstPoint=BMHQJ, secondPoint=QVGKGJ) depth=13
+RelativeToInstruction(name=RPRD, otherPoint=TBBFD, deltaX=16, deltaY=-96) depth=13
+OutsideInstruction(name=BGM, firstPoint=JPT, secondPoint=QVPB) depth=13
+RelativeToInstruction(name=NBH, otherPoint=CJS, deltaX=279, deltaY=-88) depth=13
+OutsideInstruction(name=WCT, firstPoint=TFN, secondPoint=PVHPF) depth=13
+OutsideInstruction(name=PVHPF, firstPoint=TFN, secondPoint=WCT) depth=13
+RelativeToInstruction(name=HTTR, otherPoint=BPK, deltaX=-95, deltaY=63) depth=13
+OutsideInstruction(name=JRVTTH, firstPoint=BFKQPH, secondPoint=CWPD) depth=13
+OutsideInstruction(name=CWPD, firstPoint=BFKQPH, secondPoint=JRVTTH) depth=13
+BetweenInstruction(name=WHN, firstPoint=FP, secondPoint=PHV) depth=13
+OutsideInstruction(name=SNG, firstPoint=NDRW, secondPoint=MFPH) depth=13
+BetweenInstruction(name=FQHBT, firstPoint=QFPG, secondPoint=SP) depth=13
+BetweenInstruction(name=BGM, firstPoint=QC, secondPoint=SFVB) depth=13
+BetweenInstruction(name=QPMCJJ, firstPoint=KRJ, secondPoint=NT) depth=13
+RelativeToInstruction(name=DRQQ, otherPoint=NKKKRJ, deltaX=-6, deltaY=182) depth=13
+BetweenInstruction(name=DN, firstPoint=SSDKPM, secondPoint=VTJG) depth=13
+OutsideInstruction(name=SSDKPM, firstPoint=DN, secondPoint=VTJG) depth=13
+BetweenInstruction(name=FNBD, firstPoint=BVV, secondPoint=GWSV) depth=13
+RelativeToInstruction(name=KVRJF, otherPoint=QJ, deltaX=191, deltaY=-250) depth=13
+RelativeToInstruction(name=JNGHQ, otherPoint=RFBG, deltaX=162, deltaY=-307) depth=13
+BetweenInstruction(name=NM, firstPoint=RVMQK, secondPoint=JSF) depth=13
+BetweenInstruction(name=WHN, firstPoint=DPHCS, secondPoint=WNJ) depth=13
+OutsideInstruction(name=WNJ, firstPoint=WHN, secondPoint=DPHCS) depth=13
+OutsideInstruction(name=FQHBT, firstPoint=JFRS, secondPoint=MT) depth=13
+OutsideInstruction(name=SNG, firstPoint=RSSMP, secondPoint=JCKGKN) depth=13
+BetweenInstruction(name=SSDKPM, firstPoint=PMTS, secondPoint=FMVFRG) depth=13
+RelativeToInstruction(name=VGJGW, otherPoint=WBSVVC, deltaX=28, deltaY=113) depth=13
+OutsideInstruction(name=FQHBT, firstPoint=JFRS, secondPoint=MT) depth=13
+RelativeToInstruction(name=RNF, otherPoint=WBSVVC, deltaX=-10, deltaY=133) depth=13
+OutsideInstruction(name=FJMJR, firstPoint=WRDDH, secondPoint=MQC) depth=13
+OutsideInstruction(name=MQC, firstPoint=WRDDH, secondPoint=FJMJR) depth=13
+OutsideInstruction(name=FFQ, firstPoint=CJM, secondPoint=HTTR) depth=13
+OutsideInstruction(name=HTTR, firstPoint=CJM, secondPoint=FFQ) depth=13
+OutsideInstruction(name=SNG, firstPoint=NDRW, secondPoint=MFPH) depth=13
+OutsideInstruction(name=JRVTTH, firstPoint=BFKQPH, secondPoint=CWPD) depth=13
+OutsideInstruction(name=CWPD, firstPoint=BFKQPH, secondPoint=JRVTTH) depth=13
+RelativeToInstruction(name=DBSP, otherPoint=FK, deltaX=132, deltaY=209) depth=13
+BetweenInstruction(name=SFRRK, firstPoint=HTQVH, secondPoint=DN) depth=13
+OutsideInstruction(name=DN, firstPoint=SFRRK, secondPoint=HTQVH) depth=13
+RelativeToInstruction(name=DRQQ, otherPoint=NKKKRJ, deltaX=-6, deltaY=182) depth=13
+RelativeToInstruction(name=VGJGW, otherPoint=WBSVVC, deltaX=28, deltaY=113) depth=13
+BetweenInstruction(name=NFSTPJ, firstPoint=HGQGSR, secondPoint=DSDNB) depth=13
+OutsideInstruction(name=HGQGSR, firstPoint=NFSTPJ, secondPoint=DSDNB) depth=13
+OutsideInstruction(name=FMTVBF, firstPoint=FQ, secondPoint=TRMBPG) depth=13
+OutsideInstruction(name=TRMBPG, firstPoint=FQ, secondPoint=FMTVBF) depth=13
+RelativeToInstruction(name=FFQ, otherPoint=JGGCPK, deltaX=-95, deltaY=63) depth=13
+OutsideInstruction(name=DRQQ, firstPoint=DSDNB, secondPoint=KR) depth=13
+BetweenInstruction(name=GPW, firstPoint=HTQVH, secondPoint=TFV) depth=13
+OutsideInstruction(name=TFV, firstPoint=GPW, secondPoint=HTQVH) depth=13
+OutsideInstruction(name=DDQ, firstPoint=SHTNJR, secondPoint=BTQ) depth=13
+BetweenInstruction(name=SNG, firstPoint=CDB, secondPoint=DGP) depth=13
+OutsideInstruction(name=DGP, firstPoint=SNG, secondPoint=CDB) depth=13
+BetweenInstruction(name=SFRRK, firstPoint=WDK, secondPoint=TRCRHR) depth=13
+OutsideInstruction(name=FSVPF, firstPoint=HMRHK, secondPoint=QVGKGJ) depth=13
+OutsideInstruction(name=QVGKGJ, firstPoint=HMRHK, secondPoint=FSVPF) depth=13
+RelativeToInstruction(name=NBH, otherPoint=JNJPBN, deltaX=279, deltaY=-88) depth=13
+BetweenInstruction(name=NM, firstPoint=CRRJWW, secondPoint=VR) depth=13
+RelativeToInstruction(name=WNJ, otherPoint=NVGVQB, deltaX=-51, deltaY=-120) depth=13
+BetweenInstruction(name=NFSTPJ, firstPoint=HGQGSR, secondPoint=WBSVVC) depth=13
+OutsideInstruction(name=HGQGSR, firstPoint=NFSTPJ, secondPoint=WBSVVC) depth=13
+OutsideInstruction(name=MQC, firstPoint=WDCJV, secondPoint=FJMJR) depth=13
+OutsideInstruction(name=FJMJR, firstPoint=WDCJV, secondPoint=MQC) depth=13
+RelativeToInstruction(name=WHN, otherPoint=KRK, deltaX=31, deltaY=189) depth=13
+RelativeToInstruction(name=BTG, otherPoint=TBBFD, deltaX=-211, deltaY=-146) depth=13
+BetweenInstruction(name=KHQ, firstPoint=WFM, secondPoint=JNJPBN) depth=13
+OutsideInstruction(name=WFM, firstPoint=KHQ, secondPoint=JNJPBN) depth=13
+RelativeToInstruction(name=KVRJF, otherPoint=QJ, deltaX=191, deltaY=-250) depth=13
+OutsideInstruction(name=SNG, firstPoint=RSSMP, secondPoint=JCKGKN) depth=13
+OutsideInstruction(name=SKSFS, firstPoint=VTJG, secondPoint=PG) depth=13
+OutsideInstruction(name=PG, firstPoint=VTJG, secondPoint=SKSFS) depth=13
+BetweenInstruction(name=DRQQ, firstPoint=WMPGV, secondPoint=BFKQPH) depth=13
+OutsideInstruction(name=WMPGV, firstPoint=DRQQ, secondPoint=BFKQPH) depth=13
+RelativeToInstruction(name=SSDKPM, otherPoint=TFTB, deltaX=-97, deltaY=-15) depth=13
+OutsideInstruction(name=KVRJF, firstPoint=NH, secondPoint=NQ) depth=13
+RelativeToInstruction(name=DBSP, otherPoint=FK, deltaX=132, deltaY=209) depth=13
+RelativeToInstruction(name=PVHPF, otherPoint=GMJJN, deltaX=371, deltaY=-204) depth=13
+RelativeToInstruction(name=SSDKPM, otherPoint=TFTB, deltaX=-97, deltaY=-15) depth=13
+RelativeToInstruction(name=SWSQBG, otherPoint=KP, deltaX=-145, deltaY=39) depth=14
+OutsideInstruction(name=QKPPSS, firstPoint=DGP, secondPoint=SWSQBG) depth=14
+OutsideInstruction(name=SWSQBG, firstPoint=DGP, secondPoint=QKPPSS) depth=14
+RelativeToInstruction(name=RNTFTB, otherPoint=PG, deltaX=-258, deltaY=88) depth=14
+BetweenInstruction(name=SHTNJR, firstPoint=DDQ, secondPoint=BTQ) depth=14
+OutsideInstruction(name=BTQ, firstPoint=SHTNJR, secondPoint=DDQ) depth=14
+OutsideInstruction(name=KR, firstPoint=DP, secondPoint=KBB) depth=14
+OutsideInstruction(name=GTNQC, firstPoint=FMTVBF, secondPoint=CCDT) depth=14
+OutsideInstruction(name=CCDT, firstPoint=FMTVBF, secondPoint=GTNQC) depth=14
+RelativeToInstruction(name=HW, otherPoint=SKSFS, deltaX=-258, deltaY=88) depth=14
+RelativeToInstruction(name=VRBK, otherPoint=MQC, deltaX=-295, deltaY=119) depth=14
+BetweenInstruction(name=PMTS, firstPoint=RKWBQ, secondPoint=PGQP) depth=14
+RelativeToInstruction(name=HRCWVM, otherPoint=NBFH, deltaX=-244, deltaY=152) depth=14
+BetweenInstruction(name=HRCWVM, firstPoint=WCT, secondPoint=PVHPF) depth=14
+BetweenInstruction(name=HQCPCK, firstPoint=PT, secondPoint=BMBMBH) depth=14
+RelativeToInstruction(name=RVMQK, otherPoint=PN, deltaX=326, deltaY=26) depth=14
+BetweenInstruction(name=MJG, firstPoint=NVN, secondPoint=QPMCJJ) depth=14
+OutsideInstruction(name=NVN, firstPoint=MJG, secondPoint=QPMCJJ) depth=14
+BetweenInstruction(name=NVGVQB, firstPoint=SB, secondPoint=RGGBJB) depth=14
+RelativeToInstruction(name=CJS, otherPoint=NBH, deltaX=-279, deltaY=88) depth=14
+RelativeToInstruction(name=PHV, otherPoint=TRCRHR, deltaX=-265, deltaY=-131) depth=14
+RelativeToInstruction(name=TRCRHR, otherPoint=PHV, deltaX=265, deltaY=131) depth=14
+BetweenInstruction(name=TFN, firstPoint=PVHPF, secondPoint=WCT) depth=14
+RelativeToInstruction(name=NQ, otherPoint=HPSTP, deltaX=-90, deltaY=-38) depth=14
+RelativeToInstruction(name=BPK, otherPoint=HTTR, deltaX=95, deltaY=-63) depth=14
+OutsideInstruction(name=QC, firstPoint=RF, secondPoint=SFVB) depth=14
+OutsideInstruction(name=SFVB, firstPoint=RF, secondPoint=QC) depth=14
+OutsideInstruction(name=PHV, firstPoint=WHN, secondPoint=FP) depth=14
+OutsideInstruction(name=FP, firstPoint=WHN, secondPoint=PHV) depth=14
+BetweenInstruction(name=NDRW, firstPoint=SNG, secondPoint=MFPH) depth=14
+OutsideInstruction(name=MFPH, firstPoint=NDRW, secondPoint=SNG) depth=14
+OutsideInstruction(name=SFVB, firstPoint=BGM, secondPoint=QC) depth=14
+OutsideInstruction(name=QC, firstPoint=BGM, secondPoint=SFVB) depth=14
+RelativeToInstruction(name=NKKKRJ, otherPoint=DRQQ, deltaX=6, deltaY=-182) depth=14
+BetweenInstruction(name=RVMQK, firstPoint=KHGTSF, secondPoint=HQDJQT) depth=14
+RelativeToInstruction(name=QJ, otherPoint=KVRJF, deltaX=-191, deltaY=250) depth=14
+RelativeToInstruction(name=RVMQK, otherPoint=PN, deltaX=326, deltaY=26) depth=14
+OutsideInstruction(name=JSF, firstPoint=NM, secondPoint=RVMQK) depth=14
+OutsideInstruction(name=RVMQK, firstPoint=NM, secondPoint=JSF) depth=14
+RelativeToInstruction(name=WDK, otherPoint=FP, deltaX=265, deltaY=131) depth=14
+RelativeToInstruction(name=FP, otherPoint=WDK, deltaX=-265, deltaY=-131) depth=14
+RelativeToInstruction(name=NQ, otherPoint=HPSTP, deltaX=-90, deltaY=-38) depth=14
+RelativeToInstruction(name=CCDT, otherPoint=MCCQ, deltaX=-59, deltaY=-119) depth=14
+BetweenInstruction(name=JFRS, firstPoint=FQHBT, secondPoint=MT) depth=14
+OutsideInstruction(name=MT, firstPoint=JFRS, secondPoint=FQHBT) depth=14
+BetweenInstruction(name=RSSMP, firstPoint=JCKGKN, secondPoint=SNG) depth=14
+OutsideInstruction(name=JCKGKN, firstPoint=RSSMP, secondPoint=SNG) depth=14
+OutsideInstruction(name=FMVFRG, firstPoint=SSDKPM, secondPoint=PMTS) depth=14
+OutsideInstruction(name=PMTS, firstPoint=SSDKPM, secondPoint=FMVFRG) depth=14
+BetweenInstruction(name=JFRS, firstPoint=MT, secondPoint=FQHBT) depth=14
+OutsideInstruction(name=MT, firstPoint=JFRS, secondPoint=FQHBT) depth=14
+RelativeToInstruction(name=HRCWVM, otherPoint=QW, deltaX=254, deltaY=-55) depth=14
+BetweenInstruction(name=WRDDH, firstPoint=MQC, secondPoint=FJMJR) depth=14
+BetweenInstruction(name=NDRW, firstPoint=MFPH, secondPoint=SNG) depth=14
+OutsideInstruction(name=MFPH, firstPoint=NDRW, secondPoint=SNG) depth=14
+RelativeToInstruction(name=NKKKRJ, otherPoint=DRQQ, deltaX=6, deltaY=-182) depth=14
+BetweenInstruction(name=CJS, firstPoint=TS, secondPoint=BFWNQ) depth=14
+OutsideInstruction(name=DSDNB, firstPoint=NFSTPJ, secondPoint=HGQGSR) depth=14
+OutsideInstruction(name=RVMQK, firstPoint=BVD, secondPoint=DRKWCB) depth=14
+RelativeToInstruction(name=JGGCPK, otherPoint=FFQ, deltaX=95, deltaY=-63) depth=14
+RelativeToInstruction(name=GTNQC, otherPoint=VT, deltaX=-59, deltaY=-119) depth=14
+OutsideInstruction(name=RSSMP, firstPoint=NCB, secondPoint=RFHCRQ) depth=14
+BetweenInstruction(name=DSDNB, firstPoint=DRQQ, secondPoint=KR) depth=14
+OutsideInstruction(name=KR, firstPoint=DSDNB, secondPoint=DRQQ) depth=14
+BetweenInstruction(name=SHTNJR, firstPoint=BTQ, secondPoint=DDQ) depth=14
+OutsideInstruction(name=BTQ, firstPoint=SHTNJR, secondPoint=DDQ) depth=14
+OutsideInstruction(name=TRCRHR, firstPoint=SFRRK, secondPoint=WDK) depth=14
+OutsideInstruction(name=WDK, firstPoint=SFRRK, secondPoint=TRCRHR) depth=14
+BetweenInstruction(name=HMRHK, firstPoint=QVGKGJ, secondPoint=FSVPF) depth=14
+OutsideInstruction(name=KR, firstPoint=DP, secondPoint=KBB) depth=14
+RelativeToInstruction(name=NVGVQB, otherPoint=WNJ, deltaX=51, deltaY=120) depth=14
+RelativeToInstruction(name=NQ, otherPoint=VPQ, deltaX=149, deltaY=204) depth=14
+RelativeToInstruction(name=HRCWVM, otherPoint=QW, deltaX=254, deltaY=-55) depth=14
+RelativeToInstruction(name=KRK, otherPoint=WHN, deltaX=-31, deltaY=-189) depth=14
+RelativeToInstruction(name=QJ, otherPoint=KVRJF, deltaX=-191, deltaY=250) depth=14
+BetweenInstruction(name=RSSMP, firstPoint=JCKGKN, secondPoint=SNG) depth=14
+OutsideInstruction(name=JCKGKN, firstPoint=RSSMP, secondPoint=SNG) depth=14
+RelativeToInstruction(name=MJG, otherPoint=RPDSFD, deltaX=134, deltaY=205) depth=14
+BetweenInstruction(name=BPK, firstPoint=FMVFRG, secondPoint=WCNBSN) depth=14
+OutsideInstruction(name=FMVFRG, firstPoint=BPK, secondPoint=WCNBSN) depth=14
+RelativeToInstruction(name=TFTB, otherPoint=SSDKPM, deltaX=97, deltaY=15) depth=14
+RelativeToInstruction(name=NQ, otherPoint=VPQ, deltaX=149, deltaY=204) depth=14
+RelativeToInstruction(name=QKPPSS, otherPoint=SJ, deltaX=-145, deltaY=39) depth=14
+BetweenInstruction(name=NH, firstPoint=NQ, secondPoint=KVRJF) depth=14
+OutsideInstruction(name=NQ, firstPoint=NH, secondPoint=KVRJF) depth=14
+OutsideInstruction(name=BPK, firstPoint=CJHMRR, secondPoint=JGGCPK) depth=14
+OutsideInstruction(name=JGGCPK, firstPoint=CJHMRR, secondPoint=BPK) depth=14
+OutsideInstruction(name=JSF, firstPoint=VPGKQF, secondPoint=NG) depth=14
+RelativeToInstruction(name=NH, otherPoint=NBFH, deltaX=-320, deltaY=-88) depth=14
+BetweenInstruction(name=NQ, firstPoint=WJW, secondPoint=GVDPF) depth=14
+RelativeToInstruction(name=TFTB, otherPoint=SSDKPM, deltaX=97, deltaY=15) depth=14
+OutsideInstruction(name=RVMQK, firstPoint=BVD, secondPoint=DRKWCB) depth=14
+OutsideInstruction(name=JSF, firstPoint=VPGKQF, secondPoint=NG) depth=14
+OutsideInstruction(name=RNTFTB, firstPoint=WN, secondPoint=HW) depth=14
+OutsideInstruction(name=HW, firstPoint=WN, secondPoint=RNTFTB) depth=14
+RelativeToInstruction(name=KP, otherPoint=SWSQBG, deltaX=145, deltaY=-39) depth=15
+BetweenInstruction(name=DP, firstPoint=KR, secondPoint=KBB) depth=15
+OutsideInstruction(name=KBB, firstPoint=DP, secondPoint=KR) depth=15
+BetweenInstruction(name=SB, firstPoint=TJF, secondPoint=NJR) depth=15
+OutsideInstruction(name=PGQP, firstPoint=PMTS, secondPoint=RKWBQ) depth=15
+OutsideInstruction(name=RKWBQ, firstPoint=PMTS, secondPoint=PGQP) depth=15
+RelativeToInstruction(name=NBFH, otherPoint=HRCWVM, deltaX=244, deltaY=-152) depth=15
+OutsideInstruction(name=BMBMBH, firstPoint=HQCPCK, secondPoint=PT) depth=15
+OutsideInstruction(name=PT, firstPoint=HQCPCK, secondPoint=BMBMBH) depth=15
+RelativeToInstruction(name=PN, otherPoint=RVMQK, deltaX=-326, deltaY=-26) depth=15
+OutsideInstruction(name=MCCQ, firstPoint=PRCKQ, secondPoint=VT) depth=15
+OutsideInstruction(name=VT, firstPoint=PRCKQ, secondPoint=MCCQ) depth=15
+RelativeToInstruction(name=RPDSFD, otherPoint=QKKF, deltaX=-175, deltaY=170) depth=15
+RelativeToInstruction(name=BFWNQ, otherPoint=FKMN, deltaX=-133, deltaY=229) depth=15
+OutsideInstruction(name=RGGBJB, firstPoint=NVGVQB, secondPoint=SB) depth=15
+OutsideInstruction(name=SB, firstPoint=NVGVQB, secondPoint=RGGBJB) depth=15
+RelativeToInstruction(name=HPSTP, otherPoint=NQ, deltaX=90, deltaY=38) depth=15
+BetweenInstruction(name=VPQ, firstPoint=CBVF, secondPoint=JFQMMH) depth=15
+BetweenInstruction(name=RF, firstPoint=SFVB, secondPoint=QC) depth=15
+OutsideInstruction(name=SJ, firstPoint=BJRDG, secondPoint=KP) depth=15
+OutsideInstruction(name=KP, firstPoint=BJRDG, secondPoint=SJ) depth=15
+OutsideInstruction(name=HQDJQT, firstPoint=RVMQK, secondPoint=KHGTSF) depth=15
+OutsideInstruction(name=KHGTSF, firstPoint=RVMQK, secondPoint=HQDJQT) depth=15
+BetweenInstruction(name=RGGBJB, firstPoint=WJ, secondPoint=HSKDGH) depth=15
+RelativeToInstruction(name=PN, otherPoint=RVMQK, deltaX=-326, deltaY=-26) depth=15
+RelativeToInstruction(name=HPSTP, otherPoint=NQ, deltaX=90, deltaY=38) depth=15
+RelativeToInstruction(name=MCCQ, otherPoint=CCDT, deltaX=59, deltaY=119) depth=15
+RelativeToInstruction(name=QW, otherPoint=HRCWVM, deltaX=-254, deltaY=55) depth=15
+BetweenInstruction(name=NCB, firstPoint=VBVTB, secondPoint=KJ) depth=15
+OutsideInstruction(name=RKWBQ, firstPoint=GMGKTB, secondPoint=PGQP) depth=15
+OutsideInstruction(name=PGQP, firstPoint=GMGKTB, secondPoint=RKWBQ) depth=15
+RelativeToInstruction(name=DP, otherPoint=NS, deltaX=42, deltaY=-101) depth=15
+OutsideInstruction(name=BFWNQ, firstPoint=CJS, secondPoint=TS) depth=15
+OutsideInstruction(name=TS, firstPoint=CJS, secondPoint=BFWNQ) depth=15
+OutsideInstruction(name=CDF, firstPoint=JFNHB, secondPoint=HBQ) depth=15
+RelativeToInstruction(name=CJHMRR, otherPoint=PMTMT, deltaX=290, deltaY=329) depth=15
+BetweenInstruction(name=BVD, firstPoint=DRKWCB, secondPoint=RVMQK) depth=15
+OutsideInstruction(name=DRKWCB, firstPoint=BVD, secondPoint=RVMQK) depth=15
+RelativeToInstruction(name=TS, otherPoint=CBTM, deltaX=-133, deltaY=229) depth=15
+RelativeToInstruction(name=VT, otherPoint=GTNQC, deltaX=59, deltaY=119) depth=15
+BetweenInstruction(name=NCB, firstPoint=RSSMP, secondPoint=RFHCRQ) depth=15
+OutsideInstruction(name=RFHCRQ, firstPoint=NCB, secondPoint=RSSMP) depth=15
+RelativeToInstruction(name=HQDJQT, otherPoint=KMDTM, deltaX=263, deltaY=-188) depth=15
+BetweenInstruction(name=DP, firstPoint=KBB, secondPoint=KR) depth=15
+OutsideInstruction(name=KBB, firstPoint=DP, secondPoint=KR) depth=15
+RelativeToInstruction(name=VPQ, otherPoint=NQ, deltaX=-149, deltaY=-204) depth=15
+RelativeToInstruction(name=QW, otherPoint=HRCWVM, deltaX=-254, deltaY=55) depth=15
+RelativeToInstruction(name=KHGTSF, otherPoint=GCKHN, deltaX=263, deltaY=-188) depth=15
+RelativeToInstruction(name=RPDSFD, otherPoint=MJG, deltaX=-134, deltaY=-205) depth=15
+OutsideInstruction(name=WCNBSN, firstPoint=BPK, secondPoint=FMVFRG) depth=15
+BetweenInstruction(name=NCB, firstPoint=VBVTB, secondPoint=KJ) depth=15
+BetweenInstruction(name=RF, firstPoint=WKPRM, secondPoint=FWK) depth=15
+RelativeToInstruction(name=VPQ, otherPoint=NQ, deltaX=-149, deltaY=-204) depth=15
+OutsideInstruction(name=CDF, firstPoint=JFNHB, secondPoint=HBQ) depth=15
+OutsideInstruction(name=GVDPF, firstPoint=JFQMMH, secondPoint=WJW) depth=15
+OutsideInstruction(name=WJW, firstPoint=JFQMMH, secondPoint=GVDPF) depth=15
+RelativeToInstruction(name=SJ, otherPoint=QKPPSS, deltaX=145, deltaY=-39) depth=15
+RelativeToInstruction(name=PT, otherPoint=QMHCFV, deltaX=-36, deltaY=158) depth=15
+BetweenInstruction(name=CJHMRR, firstPoint=JGGCPK, secondPoint=BPK) depth=15
+BetweenInstruction(name=VPGKQF, firstPoint=NG, secondPoint=JSF) depth=15
+OutsideInstruction(name=NG, firstPoint=VPGKQF, secondPoint=JSF) depth=15
+RelativeToInstruction(name=NBFH, otherPoint=NH, deltaX=320, deltaY=88) depth=15
+RelativeToInstruction(name=BMBMBH, otherPoint=NHJSVS, deltaX=-36, deltaY=158) depth=15
+OutsideInstruction(name=GVDPF, firstPoint=NQ, secondPoint=WJW) depth=15
+OutsideInstruction(name=WJW, firstPoint=NQ, secondPoint=GVDPF) depth=15
+BetweenInstruction(name=BVD, firstPoint=DRKWCB, secondPoint=RVMQK) depth=15
+OutsideInstruction(name=DRKWCB, firstPoint=BVD, secondPoint=RVMQK) depth=15
+BetweenInstruction(name=VPGKQF, firstPoint=NG, secondPoint=JSF) depth=15
+OutsideInstruction(name=NG, firstPoint=VPGKQF, secondPoint=JSF) depth=15
+RelativeToInstruction(name=WJW, otherPoint=MKDQFS, deltaX=-36, deltaY=-26) depth=15
+BetweenInstruction(name=WN, firstPoint=HW, secondPoint=RNTFTB) depth=15
+RelativeToInstruction(name=QKKF, otherPoint=GPN, deltaX=129, deltaY=1) depth=16
+OutsideInstruction(name=NJR, firstPoint=SB, secondPoint=TJF) depth=16
+OutsideInstruction(name=TJF, firstPoint=SB, secondPoint=NJR) depth=16
+BetweenInstruction(name=PRCKQ, firstPoint=VT, secondPoint=MCCQ) depth=16
+RelativeToInstruction(name=NJR, otherPoint=DTGV, deltaX=-352, deltaY=-68) depth=16
+RelativeToInstruction(name=QKKF, otherPoint=RPDSFD, deltaX=175, deltaY=-170) depth=16
+RelativeToInstruction(name=FKMN, otherPoint=BFWNQ, deltaX=133, deltaY=-229) depth=16
+OutsideInstruction(name=JFQMMH, firstPoint=VPQ, secondPoint=CBVF) depth=16
+OutsideInstruction(name=CBVF, firstPoint=VPQ, secondPoint=JFQMMH) depth=16
+BetweenInstruction(name=BJRDG, firstPoint=KP, secondPoint=SJ) depth=16
+BetweenInstruction(name=JFQMMH, firstPoint=CJQC, secondPoint=KGKQS) depth=16
+RelativeToInstruction(name=TJF, otherPoint=FTVHB, deltaX=-352, deltaY=-68) depth=16
+OutsideInstruction(name=HSKDGH, firstPoint=RGGBJB, secondPoint=WJ) depth=16
+OutsideInstruction(name=WJ, firstPoint=RGGBJB, secondPoint=HSKDGH) depth=16
+OutsideInstruction(name=KJ, firstPoint=NCB, secondPoint=VBVTB) depth=16
+OutsideInstruction(name=VBVTB, firstPoint=NCB, secondPoint=KJ) depth=16
+RelativeToInstruction(name=HSKDGH, otherPoint=RJHJK, deltaX=-244, deltaY=-80) depth=16
+BetweenInstruction(name=GMGKTB, firstPoint=PGQP, secondPoint=RKWBQ) depth=16
+RelativeToInstruction(name=NS, otherPoint=DP, deltaX=-42, deltaY=101) depth=16
+RelativeToInstruction(name=QKKF, otherPoint=GPN, deltaX=129, deltaY=1) depth=16
+OutsideInstruction(name=CBTM, firstPoint=WHMFMG, secondPoint=FKMN) depth=16
+OutsideInstruction(name=FKMN, firstPoint=WHMFMG, secondPoint=CBTM) depth=16
+BetweenInstruction(name=JFNHB, firstPoint=HBQ, secondPoint=CDF) depth=16
+OutsideInstruction(name=HBQ, firstPoint=JFNHB, secondPoint=CDF) depth=16
+RelativeToInstruction(name=PMTMT, otherPoint=CJHMRR, deltaX=-290, deltaY=-329) depth=16
+RelativeToInstruction(name=WJ, otherPoint=BNQMNN, deltaX=-244, deltaY=-80) depth=16
+RelativeToInstruction(name=CBTM, otherPoint=TS, deltaX=133, deltaY=-229) depth=16
+RelativeToInstruction(name=KMDTM, otherPoint=HQDJQT, deltaX=-263, deltaY=188) depth=16
+OutsideInstruction(name=KMDTM, firstPoint=WCPC, secondPoint=GCKHN) depth=16
+OutsideInstruction(name=GCKHN, firstPoint=WCPC, secondPoint=KMDTM) depth=16
+OutsideInstruction(name=WKPRM, firstPoint=BDD, secondPoint=FWK) depth=16
+OutsideInstruction(name=FWK, firstPoint=BDD, secondPoint=WKPRM) depth=16
+RelativeToInstruction(name=PMTMT, otherPoint=QKKF, deltaX=-290, deltaY=-329) depth=16
+RelativeToInstruction(name=QKKF, otherPoint=PMTMT, deltaX=290, deltaY=329) depth=16
+RelativeToInstruction(name=GCKHN, otherPoint=KHGTSF, deltaX=-263, deltaY=188) depth=16
+OutsideInstruction(name=KJ, firstPoint=NCB, secondPoint=VBVTB) depth=16
+OutsideInstruction(name=VBVTB, firstPoint=NCB, secondPoint=KJ) depth=16
+OutsideInstruction(name=FWK, firstPoint=RF, secondPoint=WKPRM) depth=16
+OutsideInstruction(name=WKPRM, firstPoint=RF, secondPoint=FWK) depth=16
+BetweenInstruction(name=JFNHB, firstPoint=HBQ, secondPoint=CDF) depth=16
+OutsideInstruction(name=HBQ, firstPoint=JFNHB, secondPoint=CDF) depth=16
+BetweenInstruction(name=JFQMMH, firstPoint=WJW, secondPoint=GVDPF) depth=16
+RelativeToInstruction(name=QMHCFV, otherPoint=PT, deltaX=36, deltaY=-158) depth=16
+RelativeToInstruction(name=NHJSVS, otherPoint=BMBMBH, deltaX=36, deltaY=-158) depth=16
+OutsideInstruction(name=NHJSVS, firstPoint=WCPC, secondPoint=QMHCFV) depth=16
+OutsideInstruction(name=QMHCFV, firstPoint=WCPC, secondPoint=NHJSVS) depth=16
+RelativeToInstruction(name=MKDQFS, otherPoint=WJW, deltaX=36, deltaY=26) depth=16
+RelativeToInstruction(name=WCPC, otherPoint=GJFCR, deltaX=-200, deltaY=-196) depth=17
+RelativeToInstruction(name=GPN, otherPoint=QKKF, deltaX=-129, deltaY=-1) depth=17
+RelativeToInstruction(name=DTGV, otherPoint=NJR, deltaX=352, deltaY=68) depth=17
+OutsideInstruction(name=KGKQS, firstPoint=JFQMMH, secondPoint=CJQC) depth=17
+OutsideInstruction(name=CJQC, firstPoint=JFQMMH, secondPoint=KGKQS) depth=17
+RelativeToInstruction(name=FTVHB, otherPoint=TJF, deltaX=352, deltaY=68) depth=17
+RelativeToInstruction(name=KGKQS, otherPoint=SM, deltaX=-198, deltaY=52) depth=17
+RelativeToInstruction(name=RJHJK, otherPoint=HSKDGH, deltaX=244, deltaY=80) depth=17
+RelativeToInstruction(name=GPN, otherPoint=QKKF, deltaX=-129, deltaY=-1) depth=17
+BetweenInstruction(name=WHMFMG, firstPoint=FKMN, secondPoint=CBTM) depth=17
+RelativeToInstruction(name=BNQMNN, otherPoint=WJ, deltaX=244, deltaY=80) depth=17
+RelativeToInstruction(name=CJQC, otherPoint=VBBKP, deltaX=-198, deltaY=52) depth=17
+BetweenInstruction(name=WCPC, firstPoint=GCKHN, secondPoint=KMDTM) depth=17
+BetweenInstruction(name=BDD, firstPoint=FWK, secondPoint=WKPRM) depth=17
+OutsideInstruction(name=DTGV, firstPoint=PWRT, secondPoint=FTVHB) depth=17
+OutsideInstruction(name=FTVHB, firstPoint=PWRT, secondPoint=DTGV) depth=17
+RelativeToInstruction(name=WCPC, otherPoint=GJFCR, deltaX=-200, deltaY=-196) depth=17
+BetweenInstruction(name=WCPC, firstPoint=QMHCFV, secondPoint=NHJSVS) depth=17
+OutsideInstruction(name=BNQMNN, firstPoint=GHDPMM, secondPoint=RJHJK) depth=17
+OutsideInstruction(name=RJHJK, firstPoint=GHDPMM, secondPoint=BNQMNN) depth=17
+RelativeToInstruction(name=GJFCR, otherPoint=WCPC, deltaX=200, deltaY=196) depth=18
+BetweenInstruction(name=GHDPMM, firstPoint=FF, secondPoint=WBNM) depth=18
+RelativeToInstruction(name=SM, otherPoint=KGKQS, deltaX=198, deltaY=-52) depth=18
+OutsideInstruction(name=VBBKP, firstPoint=MVHT, secondPoint=SM) depth=18
+OutsideInstruction(name=SM, firstPoint=MVHT, secondPoint=VBBKP) depth=18
+RelativeToInstruction(name=VBBKP, otherPoint=CJQC, deltaX=198, deltaY=-52) depth=18
+BetweenInstruction(name=GHDPMM, firstPoint=FF, secondPoint=WBNM) depth=18
+BetweenInstruction(name=PWRT, firstPoint=FTVHB, secondPoint=DTGV) depth=18
+RelativeToInstruction(name=GJFCR, otherPoint=WCPC, deltaX=200, deltaY=196) depth=18
+BetweenInstruction(name=GHDPMM, firstPoint=RJHJK, secondPoint=BNQMNN) depth=18
+RelativeToInstruction(name=WBNM, otherPoint=PBG, deltaX=367, deltaY=12) depth=19
+OutsideInstruction(name=WBNM, firstPoint=GHDPMM, secondPoint=FF) depth=19
+OutsideInstruction(name=FF, firstPoint=GHDPMM, secondPoint=WBNM) depth=19
+BetweenInstruction(name=MVHT, firstPoint=SM, secondPoint=VBBKP) depth=19
+OutsideInstruction(name=WBNM, firstPoint=GHDPMM, secondPoint=FF) depth=19
+OutsideInstruction(name=FF, firstPoint=GHDPMM, secondPoint=WBNM) depth=19
+RelativeToInstruction(name=PBG, otherPoint=WBNM, deltaX=-367, deltaY=-12) depth=20
