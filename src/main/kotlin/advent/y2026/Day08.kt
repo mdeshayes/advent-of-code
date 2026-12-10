@@ -6,7 +6,7 @@ import kotlin.collections.mutableListOf
 fun main() {
     val allLines = readAllLines("2026/day8_input.txt")
     val day08 = Day08(allLines)
-    println("Part1: ${day08.findPassword()}")
+    //println("Part1: ${day08.findPassword()}")
     println("Part2: ${day08.findBigPassword()}")
 }
 
@@ -18,20 +18,29 @@ class Day08(lines: List<String>) {
     val passwordLength = lines[2].split(" ")[2].toInt()
 
     fun findBigPassword(): String {
-        for (i in passwordStart until 10000) {
-            println(findPassword(10000))
+        val alreadyFoundPasswords = mutableSetOf<String>()
+        for (i in 1..200000L) {
+            val password = findPassword(i)
+            if (alreadyFoundPasswords.contains(password)) {
+//                println("$password found again at $i")
+            } else {
+                alreadyFoundPasswords.add(password)
+            }
+            if (i % 10000L == 0L) {
+                println("" + i + " -> " + alreadyFoundPasswords.size)
+            }
         }
-        return ""
+        return "" + alreadyFoundPasswords.size
     }
 
-    fun findPassword(passwordStart: Int = this.passwordStart): String {
+    fun findPassword(passwordStart: Long = this.passwordStart.toLong()): String {
         var password = seed;
         var i = 0
         while (password.length < passwordLength + passwordStart) {
             i++
             password += password.substring(i - 1, 2 * i - 1).reversed()
         }
-        return password.substring(passwordStart - 1, passwordStart + passwordLength - 1)
+        return password.substring((passwordStart - 1).toInt(), (passwordStart + passwordLength - 1).toInt())
     }
 
 }
